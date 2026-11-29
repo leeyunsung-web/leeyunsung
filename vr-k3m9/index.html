@@ -365,7 +365,9 @@ const orbit=new OrbitControls(camera,canvas); orbit.enableDamping=true; orbit.da
 const L=await (await fetch('live/layout.json')).json();
 // master preview (2026-11-04): room 3 (Digital), then the guestbook corridor, then the gift shop. Master mode only; visitors keep the public layout untouched
 const M3=document.documentElement.classList.contains('master');
-{ const E=M3?await fetch('live/m3.json?_='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null)
+// 2026-11-29: master mode shows the same space as visitors (p3.json). The master-only space (m3.json: rehung works, room 4, White Cube shell) is kept but not loaded; set MSPACE=true to bring it back.
+const MSPACE=false;
+{ const E=(M3&&MSPACE)?await fetch('live/m3.json?_='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null)
     :await fetch('live/p3.json?v=1112a').then(r=>r.ok?r.json():null).catch(()=>null); // 2026-11-11: visitors get room 3 too (p3.json); if it fails to load they keep rooms 1-2
   if(E){ for(const C of (E.copies||[{p:'G3_',dx:E.dx,m:!!E.mirrorR3}])) for(const b of L.baked.filter(b=>b.name.startsWith('G2_'))){ const P=b.pos.slice(); for(let i=0;i<P.length;i+=3) P[i]+=C.dx; let I=b.idx; if(C.m&&b.name==='G2_WallR'){ for(let i=2;i<P.length;i+=3) P[i]=-P[i]; I=[]; for(let i=0;i<b.idx.length;i+=3) I.push(b.idx[i],b.idx[i+2],b.idx[i+1]); } L.baked.push({...b,name:C.p+b.name.slice(3),pos:P,idx:I}); } // room 3 (and 4) = room 2's shell moved along (the far wall flipped when the exit is on the other side)
     L.rooms=[...(L.rooms||[]),...E.rooms]; if(E.wc) L.wc=E.wc; L.door23=E.door23; L.door34=E.door34||null; L.door2=E.door2; L.shop=E.shop; L.hall=E.hall||null; L.bake2=E.bake2||null; L.text3=E.text3; L.paintings=[...L.paintings,...E.paintings]; L.m3=true;
