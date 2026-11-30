@@ -107,7 +107,7 @@ select{-webkit-appearance:none;appearance:none;border-radius:0;background:#fff u
   function gate(t){ app.innerHTML = '<p class="gate">' + esc(t) + '</p>'; }
   /* 익명 방문 기록 (홈페이지와 같은 /api/t) — 마스터 기기는 빼고, 이름·키는 보내지 않음 */
   var TQ = [], TT = null, TSTART = 0;
-  function toff(){ try{ if(localStorage.getItem("lysNoTrack") === "1") return true; }catch(e){} return peek || !!navigator.webdriver; }
+  function toff(){ return true; } /* 2026-11-30: 방문 기록은 서버가 프리뷰 기록에서 직접 옮겨 적음 (중복 방지) */
   function tflush(){
     clearTimeout(TT); TT = null; if(!TQ.length) return;
     var sid = ""; try{ sid = sessionStorage.getItem("lysSid") || ""; if(!sid){ sid = Math.random().toString(36).slice(2, 10); sessionStorage.setItem("lysSid", sid); } }catch(e){}
