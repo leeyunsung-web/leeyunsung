@@ -179,10 +179,10 @@ try{var v=localStorage.getItem('t18l');if(v)set(v)}catch(e){}})();
    paypal.Buttons({
     style:{layout:"vertical",color:"black",shape:"rect",label:"pay"},
     onClick:function(data,actions){var v=vals();if(!ok(v)){note("Please enter your name, email and country first.","이름, 이메일, 국가를 먼저 입력해 주세요.",true);return actions.reject();}note("","");return actions.resolve();},
-    createOrder:function(){return fetch(API+"/api/wk/"+KEY+"/order",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(vals())}).then(function(r){return r.json().then(function(j){if(!r.ok)throw new Error(j&&j.message||"Could not start the payment.");return j.id})})},
+    createOrder:function(){try{trk("pay_open",0,"",true)}catch(e){}return fetch(API+"/api/wk/"+KEY+"/order",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(vals())}).then(function(r){return r.json().then(function(j){if(!r.ok)throw new Error(j&&j.message||"Could not start the payment.");return j.id})})},
     onApprove:function(data,actions){note("Completing your payment…","결제를 마무리하는 중입니다…");
      return fetch(API+"/api/wk/"+KEY+"/capture/"+data.orderID,{method:"POST"}).then(function(r){return r.json().then(function(j){
-      if(r.ok&&j.ok){$("rBody").innerHTML='<div class="done"><div class="tick">✓</div><p><span class="e">Thank you. Your deposit of <b>USD '+fmt(j.amount)+'</b> has been received.<br>A receipt will arrive from PayPal by email. I will be in touch shortly.<br>— Lee Yunsung</span><span class="k">감사합니다. 예약금 <b>'+fmt(j.amount)+'달러</b>가 결제되었습니다.<br>PayPal 영수증이 이메일로 발송됩니다. 곧 연락드리겠습니다.<br>— 이윤성</span></p></div>';note("","");return;}
+      if(r.ok&&j.ok){try{trk("captured",j.amount,"",true)}catch(e){}$("rBody").innerHTML='<div class="done"><div class="tick">✓</div><p><span class="e">Thank you. Your deposit of <b>USD '+fmt(j.amount)+'</b> has been received.<br>A receipt will arrive from PayPal by email. I will be in touch shortly.<br>— Lee Yunsung</span><span class="k">감사합니다. 예약금 <b>'+fmt(j.amount)+'달러</b>가 결제되었습니다.<br>PayPal 영수증이 이메일로 발송됩니다. 곧 연락드리겠습니다.<br>— 이윤성</span></p></div>';note("","");return;}
       if(j&&j.restart)return actions.restart();
       note(j&&j.message||"Payment could not be completed. You have not been charged.",j&&j.message||"결제가 완료되지 않았습니다. 요금은 청구되지 않았습니다.",true);
      })}).catch(function(){note("The connection was interrupted. Please check your PayPal account before trying again.","연결이 끊겼습니다. 다시 시도하기 전에 PayPal 계정을 확인해 주세요.",true)})},
@@ -191,6 +191,20 @@ try{var v=localStorage.getItem('t18l');if(v)set(v)}catch(e){}})();
   };
   document.head.appendChild(s);
  }).catch(function(){note("Reservation is not available right now. Please try again later.","지금은 예약할 수 없습니다. 잠시 후 다시 시도해 주세요.",true)});
+})();
+</script>
+<script>
+(function(){
+ var API="https://leeyunsung-shop.nu-layer.workers.dev",KEY="8UQzulCp9shXKWqlkYjj",d="",t0=Date.now(),q=[],sent={},maxd=0;
+ try{d=localStorage.getItem("lysd")||"";if(!/^[A-Za-z0-9]{8,40}$/.test(d)){d=(Math.random().toString(36).slice(2)+Date.now().toString(36)).replace(/[^a-z0-9]/g,"").slice(0,16);localStorage.setItem("lysd",d)}}catch(e){d=(Math.random().toString(36).slice(2)+"x0000000").slice(0,16)}
+ function flush(beacon){if(!q.length)return;var b=JSON.stringify({d:d,evs:q.splice(0,20)});try{if(beacon&&navigator.sendBeacon){navigator.sendBeacon(API+"/api/wk/"+KEY+"/ev",new Blob([b],{type:"text/plain"}));return}}catch(e){}fetch(API+"/api/wk/"+KEY+"/ev",{method:"POST",headers:{"Content-Type":"text/plain"},body:b,keepalive:true}).catch(function(){})}
+ window.trk=function(ev,n,detail,now){q.push({ev:ev,n:n||0,detail:detail||""});if(now)flush();else setTimeout(flush,800)};
+ trk("view",0,document.body.className||"en",true);
+ addEventListener("scroll",function(){var h=document.documentElement.scrollHeight-innerHeight;if(h<=0)return;var p=Math.round(scrollY/h*100);[25,50,75,100].forEach(function(m){if(p>=m&&!sent["s"+m]){sent["s"+m]=1;trk("scroll",m)}})},{passive:true});
+ document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a,button");if(!a)return;if(a.classList.contains("pd-ar"))trk("ar_open",0,"",true);else if(a.closest("blockquote"))trk("quote",0,a.getAttribute("href")||"",true);else if(a.dataset&&a.dataset.l)trk("photo",0,"lang:"+a.dataset.l);else if(/^mailto:/.test(a.getAttribute("href")||""))trk("quote",0,"mailto",true)},true);
+ ["rn","re","rc"].forEach(function(id){var el=document.getElementById(id);if(el)el.addEventListener("focus",function(){if(!sent.ro){sent.ro=1;trk("reserve_open")}})});
+ var on=false;addEventListener("pagehide",function(){if(on)return;on=true;q.push({ev:"leave",n:Math.round((Date.now()-t0)/1e3)});flush(true)});
+ document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden"&&!on){on=true;q.push({ev:"leave",n:Math.round((Date.now()-t0)/1e3)});flush(true)}else if(document.visibilityState==="visible"){on=false}});
 })();
 </script>
 </body>
