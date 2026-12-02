@@ -59,7 +59,7 @@ var D={
 'Name (optional)':'姓名（選填）','Message':'訊息','Send':'傳送','Close':'關閉',
 'The artist will reply to your email directly. Your email is used only to reply.':'藝術家會直接回信到您的電子郵件。您的電子郵件僅用於回覆。',
 'Please check your email address.':'請確認電子郵件地址。','Please write a message.':'請輸入訊息。',
-'Thank you. Your message has been sent — the artist will reply by email.':'謝謝您，訊息已送出。藝術家將以電子郵件回覆。',
+'Thank you. Your message has been sent — the artist will reply by email.':'謝謝您，訊息已送出。藝術家將以電子郵件回覆。','If you don’t see my reply, please check your spam folder.':'如果沒有看到回覆，請檢查垃圾郵件匣。','If you don’t see my emails, please check your spam folder.':'如果沒有收到郵件，請檢查垃圾郵件匣。',
 /* cart */
 'CART':'購物車','International · PayPal':'海外 · PayPal','Remove':'移除','Shipping details':'收件資訊',
 'Country':'國家／地區','Loading…':'載入中…','Select country…':'選擇國家／地區…','Type to search — e.g. J for Japan':'輸入英文搜尋 — 例：T 搜尋 Taiwan',
@@ -241,7 +241,7 @@ var DJ={
 "The artist will reply to your email directly. Your email is used only to reply.": "作家からメールで直接お返事します。メールアドレスは返信にのみ使います。",
 "Please check your email address.": "メールアドレスをご確認ください。",
 "Please write a message.": "メッセージを入力してください。",
-"Thank you. Your message has been sent — the artist will reply by email.": "ありがとうございます。メッセージを送信しました。作家からメールでお返事します。",
+"Thank you. Your message has been sent — the artist will reply by email.": "ありがとうございます。メッセージを送信しました。作家からメールでお返事します。", "If you don’t see my reply, please check your spam folder.": "返信が見当たらない場合は、迷惑メールフォルダをご確認ください。", "If you don’t see my emails, please check your spam folder.": "メールが届かない場合は、迷惑メールフォルダをご確認ください。",
 "CART": "カート",
 "International · PayPal": "海外 · PayPal",
 "Remove": "削除",
