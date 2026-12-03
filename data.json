@@ -3385,6 +3385,174 @@
   ],
   "shop": [
     {
+      "id": "s-1796294466670-12xvr",
+      "title": "Aries",
+      "author": "",
+      "authorEn": "",
+      "year": "2022",
+      "cover": "./images/w5-p-1788441580355-xiy3r.jpg",
+      "description": "〈Aries〉(2022)는 개인전 《ZODIAC》(Gallery Joyana, 마르세유, 2022)에서 선보인 작품입니다.\n태양신 헬리오스를 중심으로 열두 별자리를 애니메이션의 캐릭터로 그린 〈Zodiac〉 연작 가운데 한 점입니다.",
+      "slug": "aries-2022",
+      "photoRows": [
+        {
+          "id": "rowc-s-1796294466670-12xvr-a1",
+          "cols": 1,
+          "photos": [
+            {
+              "id": "pc-s-1796294466670-12xvr-a1",
+              "image": "./images/w5-p-1788441580355-xiy3r.jpg",
+              "caption": ""
+            }
+          ]
+        }
+      ],
+      "spec1": "53 × 45 cm",
+      "spec2": "Oil on canvas",
+      "edition": "Unique work",
+      "priceKrw": "3000000",
+      "priceUsd": "2300",
+      "buyKr": "",
+      "buyUs": "",
+      "soldOut": false,
+      "rowCols": 3,
+      "category": "original",
+      "shipProfile": "flat",
+      "coverInRows": true,
+      "descriptionEn": "Aries (2022) is a painting shown in the solo exhibition ZODIAC (Gallery Joyana, Marseille, 2022).\nIt belongs to the Zodiac series, in which the twelve signs of the zodiac are painted as animation characters gathered around the sun god Helios.",
+      "original": {
+        "workId": "w5",
+        "image": "./images/w5-p-1788441580355-xiy3r.jpg"
+      },
+      "hidden": true,
+      "rowAlone": false
+    },
+    {
+      "id": "s-1796294466671-g1gjq",
+      "title": "Gemini",
+      "author": "",
+      "authorEn": "",
+      "year": "2022",
+      "cover": "./images/w5-p-1788441864288-y9ejg.jpg",
+      "description": "〈Gemini〉(2022)는 개인전 《ZODIAC》(Gallery Joyana, 마르세유, 2022)에서 선보인 작품입니다.\n태양신 헬리오스를 중심으로 열두 별자리를 애니메이션의 캐릭터로 그린 〈Zodiac〉 연작 가운데 한 점입니다.",
+      "slug": "gemini-2022",
+      "photoRows": [
+        {
+          "id": "rowc-s-1796294466671-g1gjq-a1",
+          "cols": 1,
+          "photos": [
+            {
+              "id": "pc-s-1796294466671-g1gjq-a1",
+              "image": "./images/w5-p-1788441864288-y9ejg.jpg",
+              "caption": ""
+            }
+          ]
+        }
+      ],
+      "spec1": "53 × 45 cm",
+      "spec2": "Oil on canvas",
+      "edition": "Unique work",
+      "priceKrw": "3000000",
+      "priceUsd": "2300",
+      "buyKr": "",
+      "buyUs": "",
+      "soldOut": false,
+      "rowCols": 3,
+      "category": "original",
+      "shipProfile": "flat",
+      "coverInRows": true,
+      "descriptionEn": "Gemini (2022) is a painting shown in the solo exhibition ZODIAC (Gallery Joyana, Marseille, 2022).\nIt belongs to the Zodiac series, in which the twelve signs of the zodiac are painted as animation characters gathered around the sun god Helios.",
+      "original": {
+        "workId": "w5",
+        "image": "./images/w5-p-1788441864288-y9ejg.jpg"
+      },
+      "hidden": true,
+      "rowAlone": false
+    },
+    {
+      "id": "s-1796294466672-pmdgw",
+      "title": "Scorpio",
+      "author": "",
+      "authorEn": "",
+      "year": "2022",
+      "cover": "./images/w5-p-1788442082080-fsewc.jpg",
+      "description": "〈Scorpio〉(2022)는 개인전 《ZODIAC》(Gallery Joyana, 마르세유, 2022)에서 선보인 작품입니다.\n태양신 헬리오스를 중심으로 열두 별자리를 애니메이션의 캐릭터로 그린 〈Zodiac〉 연작 가운데 한 점입니다.",
+      "slug": "scorpio-2022",
+      "photoRows": [
+        {
+          "id": "rowc-s-1796294466672-pmdgw-a1",
+          "cols": 1,
+          "photos": [
+            {
+              "id": "pc-s-1796294466672-pmdgw-a1",
+              "image": "./images/w5-p-1788442082080-fsewc.jpg",
+              "caption": ""
+            }
+          ]
+        }
+      ],
+      "spec1": "53 × 45 cm",
+      "spec2": "Oil on canvas",
+      "edition": "Unique work",
+      "priceKrw": "3000000",
+      "priceUsd": "2300",
+      "buyKr": "",
+      "buyUs": "",
+      "soldOut": false,
+      "rowCols": 3,
+      "category": "original",
+      "shipProfile": "flat",
+      "coverInRows": true,
+      "descriptionEn": "Scorpio (2022) is a painting shown in the solo exhibition ZODIAC (Gallery Joyana, Marseille, 2022).\nIt belongs to the Zodiac series, in which the twelve signs of the zodiac are painted as animation characters gathered around the sun god Helios.",
+      "original": {
+        "workId": "w5",
+        "image": "./images/w5-p-1788442082080-fsewc.jpg"
+      },
+      "hidden": true,
+      "rowAlone": false
+    },
+    {
+      "id": "s-1796294466673-f0lgb",
+      "title": "Wrath of Helios",
+      "author": "",
+      "authorEn": "",
+      "year": "2022",
+      "cover": "./images/w5-p-1788440640209-pl3pg.jpg",
+      "description": "〈Wrath of Helios〉(2022)는 개인전 《ZODIAC》(Gallery Joyana, 마르세유, 2022)에서 선보인 작품입니다.\n열두 별자리의 중심에 선 태양신 헬리오스를 그린 작품으로, 〈Zodiac〉 연작 가운데 한 점입니다.",
+      "slug": "wrath-of-helios-2022",
+      "photoRows": [
+        {
+          "id": "rowc-s-1796294466673-f0lgb-a1",
+          "cols": 1,
+          "photos": [
+            {
+              "id": "pc-s-1796294466673-f0lgb-a1",
+              "image": "./images/w5-p-1788440640209-pl3pg.jpg",
+              "caption": ""
+            }
+          ]
+        }
+      ],
+      "spec1": "60 × 73 cm",
+      "spec2": "Oil on canvas",
+      "edition": "Unique work",
+      "priceKrw": "5000000",
+      "priceUsd": "3800",
+      "buyKr": "",
+      "buyUs": "",
+      "soldOut": false,
+      "rowCols": 3,
+      "category": "original",
+      "shipProfile": "flat",
+      "coverInRows": true,
+      "descriptionEn": "Wrath of Helios (2022) is a painting shown in the solo exhibition ZODIAC (Gallery Joyana, Marseille, 2022).\nIt depicts the sun god Helios, who stands at the center of the twelve signs in the Zodiac series.",
+      "original": {
+        "workId": "w5",
+        "image": "./images/w5-p-1788440640209-pl3pg.jpg"
+      },
+      "hidden": true,
+      "rowAlone": true
+    },
+    {
       "id": "s-1790770248545-hgcaz",
       "title": "The Three Graces Pixel Props 05",
       "cover": "./images/s-1790770248545-hgcaz-cover-e0104b1f.jpg",
@@ -4005,174 +4173,6 @@
       "rowAlone": true
     },
     {
-      "id": "s-1796294466670-12xvr",
-      "title": "Aries",
-      "author": "",
-      "authorEn": "",
-      "year": "2022",
-      "cover": "./images/w5-p-1788441580355-xiy3r.jpg",
-      "description": "〈Aries〉(2022)는 개인전 《ZODIAC》(Gallery Joyana, 마르세유, 2022)에서 선보인 작품입니다.\n태양신 헬리오스를 중심으로 열두 별자리를 애니메이션의 캐릭터로 그린 〈Zodiac〉 연작 가운데 한 점입니다.",
-      "slug": "aries-2022",
-      "photoRows": [
-        {
-          "id": "rowc-s-1796294466670-12xvr-a1",
-          "cols": 1,
-          "photos": [
-            {
-              "id": "pc-s-1796294466670-12xvr-a1",
-              "image": "./images/w5-p-1788441580355-xiy3r.jpg",
-              "caption": ""
-            }
-          ]
-        }
-      ],
-      "spec1": "53 × 45 cm",
-      "spec2": "Oil on canvas",
-      "edition": "Unique work",
-      "priceKrw": "3000000",
-      "priceUsd": "2300",
-      "buyKr": "",
-      "buyUs": "",
-      "soldOut": false,
-      "rowCols": 3,
-      "category": "original",
-      "shipProfile": "flat",
-      "coverInRows": true,
-      "descriptionEn": "Aries (2022) is a painting shown in the solo exhibition ZODIAC (Gallery Joyana, Marseille, 2022).\nIt belongs to the Zodiac series, in which the twelve signs of the zodiac are painted as animation characters gathered around the sun god Helios.",
-      "original": {
-        "workId": "w5",
-        "image": "./images/w5-p-1788441580355-xiy3r.jpg"
-      },
-      "hidden": true,
-      "rowAlone": true
-    },
-    {
-      "id": "s-1796294466671-g1gjq",
-      "title": "Gemini",
-      "author": "",
-      "authorEn": "",
-      "year": "2022",
-      "cover": "./images/w5-p-1788441864288-y9ejg.jpg",
-      "description": "〈Gemini〉(2022)는 개인전 《ZODIAC》(Gallery Joyana, 마르세유, 2022)에서 선보인 작품입니다.\n태양신 헬리오스를 중심으로 열두 별자리를 애니메이션의 캐릭터로 그린 〈Zodiac〉 연작 가운데 한 점입니다.",
-      "slug": "gemini-2022",
-      "photoRows": [
-        {
-          "id": "rowc-s-1796294466671-g1gjq-a1",
-          "cols": 1,
-          "photos": [
-            {
-              "id": "pc-s-1796294466671-g1gjq-a1",
-              "image": "./images/w5-p-1788441864288-y9ejg.jpg",
-              "caption": ""
-            }
-          ]
-        }
-      ],
-      "spec1": "53 × 45 cm",
-      "spec2": "Oil on canvas",
-      "edition": "Unique work",
-      "priceKrw": "3000000",
-      "priceUsd": "2300",
-      "buyKr": "",
-      "buyUs": "",
-      "soldOut": false,
-      "rowCols": 3,
-      "category": "original",
-      "shipProfile": "flat",
-      "coverInRows": true,
-      "descriptionEn": "Gemini (2022) is a painting shown in the solo exhibition ZODIAC (Gallery Joyana, Marseille, 2022).\nIt belongs to the Zodiac series, in which the twelve signs of the zodiac are painted as animation characters gathered around the sun god Helios.",
-      "original": {
-        "workId": "w5",
-        "image": "./images/w5-p-1788441864288-y9ejg.jpg"
-      },
-      "hidden": true,
-      "rowAlone": true
-    },
-    {
-      "id": "s-1796294466672-pmdgw",
-      "title": "Scorpio",
-      "author": "",
-      "authorEn": "",
-      "year": "2022",
-      "cover": "./images/w5-p-1788442082080-fsewc.jpg",
-      "description": "〈Scorpio〉(2022)는 개인전 《ZODIAC》(Gallery Joyana, 마르세유, 2022)에서 선보인 작품입니다.\n태양신 헬리오스를 중심으로 열두 별자리를 애니메이션의 캐릭터로 그린 〈Zodiac〉 연작 가운데 한 점입니다.",
-      "slug": "scorpio-2022",
-      "photoRows": [
-        {
-          "id": "rowc-s-1796294466672-pmdgw-a1",
-          "cols": 1,
-          "photos": [
-            {
-              "id": "pc-s-1796294466672-pmdgw-a1",
-              "image": "./images/w5-p-1788442082080-fsewc.jpg",
-              "caption": ""
-            }
-          ]
-        }
-      ],
-      "spec1": "53 × 45 cm",
-      "spec2": "Oil on canvas",
-      "edition": "Unique work",
-      "priceKrw": "3000000",
-      "priceUsd": "2300",
-      "buyKr": "",
-      "buyUs": "",
-      "soldOut": false,
-      "rowCols": 3,
-      "category": "original",
-      "shipProfile": "flat",
-      "coverInRows": true,
-      "descriptionEn": "Scorpio (2022) is a painting shown in the solo exhibition ZODIAC (Gallery Joyana, Marseille, 2022).\nIt belongs to the Zodiac series, in which the twelve signs of the zodiac are painted as animation characters gathered around the sun god Helios.",
-      "original": {
-        "workId": "w5",
-        "image": "./images/w5-p-1788442082080-fsewc.jpg"
-      },
-      "hidden": true,
-      "rowAlone": true
-    },
-    {
-      "id": "s-1796294466673-f0lgb",
-      "title": "Wrath of Helios",
-      "author": "",
-      "authorEn": "",
-      "year": "2022",
-      "cover": "./images/w5-p-1788440640209-pl3pg.jpg",
-      "description": "〈Wrath of Helios〉(2022)는 개인전 《ZODIAC》(Gallery Joyana, 마르세유, 2022)에서 선보인 작품입니다.\n열두 별자리의 중심에 선 태양신 헬리오스를 그린 작품으로, 〈Zodiac〉 연작 가운데 한 점입니다.",
-      "slug": "wrath-of-helios-2022",
-      "photoRows": [
-        {
-          "id": "rowc-s-1796294466673-f0lgb-a1",
-          "cols": 1,
-          "photos": [
-            {
-              "id": "pc-s-1796294466673-f0lgb-a1",
-              "image": "./images/w5-p-1788440640209-pl3pg.jpg",
-              "caption": ""
-            }
-          ]
-        }
-      ],
-      "spec1": "60 × 73 cm",
-      "spec2": "Oil on canvas",
-      "edition": "Unique work",
-      "priceKrw": "5000000",
-      "priceUsd": "3800",
-      "buyKr": "",
-      "buyUs": "",
-      "soldOut": false,
-      "rowCols": 3,
-      "category": "original",
-      "shipProfile": "flat",
-      "coverInRows": true,
-      "descriptionEn": "Wrath of Helios (2022) is a painting shown in the solo exhibition ZODIAC (Gallery Joyana, Marseille, 2022).\nIt depicts the sun god Helios, who stands at the center of the twelve signs in the Zodiac series.",
-      "original": {
-        "workId": "w5",
-        "image": "./images/w5-p-1788440640209-pl3pg.jpg"
-      },
-      "hidden": true,
-      "rowAlone": true
-    },
-    {
       "id": "s-1791254521015-hvrt2",
       "title": "Torso 10",
       "author": "",
@@ -4213,7 +4213,7 @@
       "buyKr": "",
       "buyUs": "",
       "soldOut": false,
-      "rowCols": 3,
+      "rowCols": 2,
       "category": "original",
       "shipProfile": "flat",
       "coverInRows": true,
@@ -4223,6 +4223,164 @@
       },
       "inquiryOnly": true,
       "descriptionEn": "Torso 10 (2020) is a painting from the Torso series, begun in 2012. The series takes the torso of classical sculpture, a body without arms or legs, as its basis and redraws it in the visual language of animation and subculture."
+    },
+    {
+      "id": "s-1791255439727-qkh2e",
+      "title": "Torso 18",
+      "author": "",
+      "authorEn": "",
+      "year": "2024",
+      "cover": "./images/w3-p-1787593029600-54rtv.jpg",
+      "description": "〈Torso 18〉(2024)는 2012년부터 이어 온 〈Torso〉 연작의 작품입니다.\n팔과 다리가 없는 고전 조각의 토르소를 바탕으로, 애니메이션과 서브컬처의 시각 언어로 다시 그린 연작입니다.",
+      "slug": "torso-18",
+      "photoRows": [
+        {
+          "id": "rowc-s-1791255439727-qkh2e-4c698c",
+          "cols": 1,
+          "photos": [
+            {
+              "id": "pc-s-1791255439727-qkh2e-4c698c",
+              "image": "./images/w3-p-1787593029600-54rtv.jpg",
+              "caption": ""
+            }
+          ]
+        },
+        {
+          "id": "row-1791255503620-pjlbz",
+          "cols": 1,
+          "photos": [
+            {
+              "id": "p-1791255503620-gogx5",
+              "image": "./images/w3-p-1787385568997-d3x3y.jpg",
+              "caption": ""
+            }
+          ]
+        }
+      ],
+      "spec1": "162 × 130 cm",
+      "spec2": "Oil on canvas",
+      "edition": "Unique work",
+      "priceKrw": "",
+      "priceUsd": "",
+      "buyKr": "",
+      "buyUs": "",
+      "soldOut": false,
+      "rowCols": 2,
+      "category": "original",
+      "shipProfile": "flat",
+      "coverInRows": true,
+      "descriptionEn": "Torso 18 (2024) is a painting from the Torso series, begun in 2012. The series takes the torso of classical sculpture, a body without arms or legs, as its basis and redraws it in the visual language of animation and subculture.",
+      "original": {
+        "workId": "w3",
+        "image": "./images/w3-p-1787593029600-54rtv.jpg"
+      },
+      "inquiryOnly": true
+    },
+    {
+      "id": "s-1796294786323-9pq1i",
+      "title": "Torso 12",
+      "author": "",
+      "authorEn": "",
+      "year": "2023",
+      "cover": "./images/w3-p-1787592524596-xvwug.jpg",
+      "description": "〈Torso 12〉(2023)는 2012년부터 이어 온 〈Torso〉 연작의 작품입니다.\n팔과 다리가 없는 고전 조각의 토르소를 바탕으로, 애니메이션과 서브컬처의 시각 언어로 다시 그린 연작입니다.",
+      "slug": "torso-12",
+      "photoRows": [
+        {
+          "id": "rowc-s-1796294786323-9pq1i-a1",
+          "cols": 1,
+          "photos": [
+            {
+              "id": "pc-s-1796294786323-9pq1i-a1",
+              "image": "./images/w3-p-1787592524596-xvwug.jpg",
+              "caption": ""
+            }
+          ]
+        },
+        {
+          "id": "row-1796294786323-tuqp9",
+          "cols": 1,
+          "photos": [
+            {
+              "id": "p-1796294786323-7zg5x",
+              "image": "./images/w3-p-1787385568997-d3x3y.jpg",
+              "caption": ""
+            }
+          ]
+        }
+      ],
+      "spec1": "162 × 130 cm",
+      "spec2": "Oil on canvas",
+      "edition": "Unique work",
+      "priceKrw": "",
+      "priceUsd": "",
+      "buyKr": "",
+      "buyUs": "",
+      "soldOut": false,
+      "rowCols": 2,
+      "category": "original",
+      "shipProfile": "flat",
+      "coverInRows": true,
+      "descriptionEn": "Torso 12 (2023) is a painting from the Torso series, begun in 2012. The series takes the torso of classical sculpture, a body without arms or legs, as its basis and redraws it in the visual language of animation and subculture.",
+      "original": {
+        "workId": "w3",
+        "image": "./images/w3-p-1787592524596-xvwug.jpg"
+      },
+      "inquiryOnly": true,
+      "hidden": true
+    },
+    {
+      "id": "s-1796294786324-p0943",
+      "title": "Torso 13",
+      "author": "",
+      "authorEn": "",
+      "year": "2024",
+      "cover": "./images/w3-p-1787592964596-nhm78.jpg",
+      "description": "〈Torso 13〉(2024)는 2012년부터 이어 온 〈Torso〉 연작의 작품입니다.\n팔과 다리가 없는 고전 조각의 토르소를 바탕으로, 애니메이션과 서브컬처의 시각 언어로 다시 그린 연작입니다.",
+      "slug": "torso-13",
+      "photoRows": [
+        {
+          "id": "rowc-s-1796294786324-p0943-a1",
+          "cols": 1,
+          "photos": [
+            {
+              "id": "pc-s-1796294786324-p0943-a1",
+              "image": "./images/w3-p-1787592964596-nhm78.jpg",
+              "caption": ""
+            }
+          ]
+        },
+        {
+          "id": "row-1796294786324-8u73l",
+          "cols": 1,
+          "photos": [
+            {
+              "id": "p-1796294786324-vlph6",
+              "image": "./images/w3-p-1787385568997-d3x3y.jpg",
+              "caption": ""
+            }
+          ]
+        }
+      ],
+      "spec1": "162 × 130 cm",
+      "spec2": "Oil on canvas",
+      "edition": "Unique work",
+      "priceKrw": "",
+      "priceUsd": "",
+      "buyKr": "",
+      "buyUs": "",
+      "soldOut": false,
+      "rowCols": 2,
+      "category": "original",
+      "shipProfile": "flat",
+      "coverInRows": true,
+      "descriptionEn": "Torso 13 (2024) is a painting from the Torso series, begun in 2012. The series takes the torso of classical sculpture, a body without arms or legs, as its basis and redraws it in the visual language of animation and subculture.",
+      "original": {
+        "workId": "w3",
+        "image": "./images/w3-p-1787592964596-nhm78.jpg"
+      },
+      "inquiryOnly": true,
+      "hidden": true
     },
     {
       "id": "s-1793432663182-q6pra",
@@ -4276,164 +4434,6 @@
       },
       "inquiryOnly": true,
       "hidden": false
-    },
-    {
-      "id": "s-1791255439727-qkh2e",
-      "title": "Torso 18",
-      "author": "",
-      "authorEn": "",
-      "year": "2024",
-      "cover": "./images/w3-p-1787593029600-54rtv.jpg",
-      "description": "〈Torso 18〉(2024)는 2012년부터 이어 온 〈Torso〉 연작의 작품입니다.\n팔과 다리가 없는 고전 조각의 토르소를 바탕으로, 애니메이션과 서브컬처의 시각 언어로 다시 그린 연작입니다.",
-      "slug": "torso-18",
-      "photoRows": [
-        {
-          "id": "rowc-s-1791255439727-qkh2e-4c698c",
-          "cols": 1,
-          "photos": [
-            {
-              "id": "pc-s-1791255439727-qkh2e-4c698c",
-              "image": "./images/w3-p-1787593029600-54rtv.jpg",
-              "caption": ""
-            }
-          ]
-        },
-        {
-          "id": "row-1791255503620-pjlbz",
-          "cols": 1,
-          "photos": [
-            {
-              "id": "p-1791255503620-gogx5",
-              "image": "./images/w3-p-1787385568997-d3x3y.jpg",
-              "caption": ""
-            }
-          ]
-        }
-      ],
-      "spec1": "162 × 130 cm",
-      "spec2": "Oil on canvas",
-      "edition": "Unique work",
-      "priceKrw": "",
-      "priceUsd": "",
-      "buyKr": "",
-      "buyUs": "",
-      "soldOut": false,
-      "rowCols": 3,
-      "category": "original",
-      "shipProfile": "flat",
-      "coverInRows": true,
-      "descriptionEn": "Torso 18 (2024) is a painting from the Torso series, begun in 2012. The series takes the torso of classical sculpture, a body without arms or legs, as its basis and redraws it in the visual language of animation and subculture.",
-      "original": {
-        "workId": "w3",
-        "image": "./images/w3-p-1787593029600-54rtv.jpg"
-      },
-      "inquiryOnly": true
-    },
-    {
-      "id": "s-1796294786323-9pq1i",
-      "title": "Torso 12",
-      "author": "",
-      "authorEn": "",
-      "year": "2023",
-      "cover": "./images/w3-p-1787592524596-xvwug.jpg",
-      "description": "〈Torso 12〉(2023)는 2012년부터 이어 온 〈Torso〉 연작의 작품입니다.\n팔과 다리가 없는 고전 조각의 토르소를 바탕으로, 애니메이션과 서브컬처의 시각 언어로 다시 그린 연작입니다.",
-      "slug": "torso-12",
-      "photoRows": [
-        {
-          "id": "rowc-s-1796294786323-9pq1i-a1",
-          "cols": 1,
-          "photos": [
-            {
-              "id": "pc-s-1796294786323-9pq1i-a1",
-              "image": "./images/w3-p-1787592524596-xvwug.jpg",
-              "caption": ""
-            }
-          ]
-        },
-        {
-          "id": "row-1796294786323-tuqp9",
-          "cols": 1,
-          "photos": [
-            {
-              "id": "p-1796294786323-7zg5x",
-              "image": "./images/w3-p-1787385568997-d3x3y.jpg",
-              "caption": ""
-            }
-          ]
-        }
-      ],
-      "spec1": "162 × 130 cm",
-      "spec2": "Oil on canvas",
-      "edition": "Unique work",
-      "priceKrw": "",
-      "priceUsd": "",
-      "buyKr": "",
-      "buyUs": "",
-      "soldOut": false,
-      "rowCols": 3,
-      "category": "original",
-      "shipProfile": "flat",
-      "coverInRows": true,
-      "descriptionEn": "Torso 12 (2023) is a painting from the Torso series, begun in 2012. The series takes the torso of classical sculpture, a body without arms or legs, as its basis and redraws it in the visual language of animation and subculture.",
-      "original": {
-        "workId": "w3",
-        "image": "./images/w3-p-1787592524596-xvwug.jpg"
-      },
-      "inquiryOnly": true,
-      "hidden": true
-    },
-    {
-      "id": "s-1796294786324-p0943",
-      "title": "Torso 13",
-      "author": "",
-      "authorEn": "",
-      "year": "2024",
-      "cover": "./images/w3-p-1787592964596-nhm78.jpg",
-      "description": "〈Torso 13〉(2024)는 2012년부터 이어 온 〈Torso〉 연작의 작품입니다.\n팔과 다리가 없는 고전 조각의 토르소를 바탕으로, 애니메이션과 서브컬처의 시각 언어로 다시 그린 연작입니다.",
-      "slug": "torso-13",
-      "photoRows": [
-        {
-          "id": "rowc-s-1796294786324-p0943-a1",
-          "cols": 1,
-          "photos": [
-            {
-              "id": "pc-s-1796294786324-p0943-a1",
-              "image": "./images/w3-p-1787592964596-nhm78.jpg",
-              "caption": ""
-            }
-          ]
-        },
-        {
-          "id": "row-1796294786324-8u73l",
-          "cols": 1,
-          "photos": [
-            {
-              "id": "p-1796294786324-vlph6",
-              "image": "./images/w3-p-1787385568997-d3x3y.jpg",
-              "caption": ""
-            }
-          ]
-        }
-      ],
-      "spec1": "162 × 130 cm",
-      "spec2": "Oil on canvas",
-      "edition": "Unique work",
-      "priceKrw": "",
-      "priceUsd": "",
-      "buyKr": "",
-      "buyUs": "",
-      "soldOut": false,
-      "rowCols": 3,
-      "category": "original",
-      "shipProfile": "flat",
-      "coverInRows": true,
-      "descriptionEn": "Torso 13 (2024) is a painting from the Torso series, begun in 2012. The series takes the torso of classical sculpture, a body without arms or legs, as its basis and redraws it in the visual language of animation and subculture.",
-      "original": {
-        "workId": "w3",
-        "image": "./images/w3-p-1787592964596-nhm78.jpg"
-      },
-      "inquiryOnly": true,
-      "hidden": true
     },
     {
       "id": "s-1793281860372-q9sg2",
