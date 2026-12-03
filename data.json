@@ -3553,225 +3553,6 @@
       "rowAlone": true
     },
     {
-      "id": "s-1790770248545-hgcaz",
-      "title": "The Three Graces Pixel Props 05",
-      "cover": "./images/s-1790770248545-hgcaz-cover-e0104b1f.jpg",
-      "description": "〈The Three Graces Pixel Props 05〉(2019)는 개인전 《PIXEL PROMETHEUS THE THREE GRACES》(STANDARD.a + Superellipse Gallery, 서울, 2019)에서 선보인 작품입니다.\n삼미신의 얼굴과 몸의 일부를 픽셀로 옮긴 연작 가운데 한 점입니다.",
-      "slug": "the-three-graces-pixel-props-05",
-      "photoRows": [
-        {
-          "id": "rowc-s-1790770248545-hgcaz-4a8bfa",
-          "cols": 1,
-          "photos": [
-            {
-              "id": "pc-s-1790770248545-hgcaz-4a8bfa",
-              "image": "./images/s-1790770248545-hgcaz-cover-e0104b1f.jpg",
-              "caption": ""
-            }
-          ]
-        },
-        {
-          "id": "row-1790770289986-xbl0h",
-          "cols": 1,
-          "photos": [
-            {
-              "id": "p-1790770289986-097o0",
-              "image": "./images/w-1790766011679-go31v-p-1790798114177-wlw8x-b702a6ed.jpg",
-              "caption": ""
-            }
-          ]
-        },
-        {
-          "id": "row-1791253688368-50fr7",
-          "cols": 1,
-          "photos": [
-            {
-              "id": "p-1791253688368-w9zql",
-              "image": "./images/w-1790766011679-go31v-p-1790766278961-3rlwe-dba4843a.jpg",
-              "caption": ""
-            }
-          ]
-        }
-      ],
-      "spec1": "15 × 15 cm",
-      "spec2": "Oil on canvas",
-      "edition": "Unique work",
-      "priceKrw": "500000",
-      "priceUsd": "400",
-      "buyKr": "",
-      "buyUs": "",
-      "soldOut": false,
-      "category": "original",
-      "shipProfile": "flat",
-      "coverInRows": true,
-      "rowCols": 4,
-      "year": "2019",
-      "descriptionEn": "The Three Graces Pixel Props 05 (2019) is a painting first shown in the solo exhibition PIXEL PROMETHEUS THE THREE GRACES (STANDARD.a + Superellipse Gallery, Seoul, 2019). It belongs to a series that renders parts of the faces and bodies of the Three Graces in pixels.",
-      "original": {
-        "workId": "w-1790766011679-go31v",
-        "image": "./images/w-1790766011679-go31v-p-1790798114177-wlw8x-b702a6ed.jpg"
-      },
-      "author": "",
-      "authorEn": "",
-      "hidden": false
-    },
-    {
-      "id": "s-1790770433538-xp87a",
-      "title": "The Three Graces Pixel Props 08",
-      "cover": "./images/s-1790770433538-xp87a-cover-d307e54f.jpg",
-      "description": "〈The Three Graces Pixel Props 08〉(2019)는 개인전 《PIXEL PROMETHEUS THE THREE GRACES》(STANDARD.a + Superellipse Gallery, 서울, 2019)에서 선보인 작품입니다.\n삼미신의 얼굴과 몸의 일부를 픽셀로 옮긴 연작 가운데 한 점입니다.",
-      "slug": "the-three-graces-pixel-props-08",
-      "photoRows": [
-        {
-          "id": "rowc-s-1790770433538-xp87a-11a5c6",
-          "cols": 1,
-          "photos": [
-            {
-              "id": "pc-s-1790770433538-xp87a-11a5c6",
-              "image": "./images/s-1790770433538-xp87a-cover-d307e54f.jpg",
-              "caption": ""
-            }
-          ]
-        },
-        {
-          "id": "row-1791252656118-9rgro",
-          "cols": 1,
-          "photos": [
-            {
-              "id": "p-1791252656118-zo4jy",
-              "image": "./images/w-1790766011679-go31v-p-1790766278961-3rlwe-dba4843a.jpg",
-              "caption": ""
-            }
-          ]
-        }
-      ],
-      "spec1": "15 × 15 cm",
-      "spec2": "Oil on canvas",
-      "edition": "Unique work",
-      "priceKrw": "500000",
-      "priceUsd": "400",
-      "buyKr": "",
-      "buyUs": "",
-      "soldOut": false,
-      "category": "original",
-      "shipProfile": "flat",
-      "coverInRows": true,
-      "rowCols": 4,
-      "year": "2019",
-      "descriptionEn": "The Three Graces Pixel Props 08 (2019) is a painting first shown in the solo exhibition PIXEL PROMETHEUS THE THREE GRACES (STANDARD.a + Superellipse Gallery, Seoul, 2019). It belongs to a series that renders parts of the faces and bodies of the Three Graces in pixels.",
-      "original": {
-        "workId": "w-1790766011679-go31v",
-        "image": "./images/w-1790766011679-go31v-p-1790797739836-pynr4-16dc435e.jpg"
-      },
-      "author": "",
-      "authorEn": "",
-      "hidden": false
-    },
-    {
-      "id": "s-1790770458879-rgl4h",
-      "title": "The Three Graces Pixel Props 09",
-      "cover": "./images/s-1790770458879-rgl4h-cover-4b98cd69.jpg",
-      "description": "〈The Three Graces Pixel Props 09〉(2019)는 개인전 《PIXEL PROMETHEUS THE THREE GRACES》(STANDARD.a + Superellipse Gallery, 서울, 2019)에서 선보인 작품입니다.\n삼미신의 얼굴과 몸의 일부를 픽셀로 옮긴 연작 가운데 한 점입니다.",
-      "slug": "the-three-graces-pixel-props-09",
-      "photoRows": [
-        {
-          "id": "rowc-s-1790770458879-rgl4h-e5abda",
-          "cols": 1,
-          "photos": [
-            {
-              "id": "pc-s-1790770458879-rgl4h-e5abda",
-              "image": "./images/s-1790770458879-rgl4h-cover-4b98cd69.jpg",
-              "caption": ""
-            }
-          ]
-        },
-        {
-          "id": "row-1791252630823-ojtir",
-          "cols": 1,
-          "photos": [
-            {
-              "id": "p-1791252630823-ahmps",
-              "image": "./images/w-1790766011679-go31v-p-1790766278961-3rlwe-dba4843a.jpg",
-              "caption": ""
-            }
-          ]
-        }
-      ],
-      "spec1": "15 × 15 cm",
-      "spec2": "Oil on canvas",
-      "edition": "Unique work",
-      "priceKrw": "500000",
-      "priceUsd": "400",
-      "buyKr": "",
-      "buyUs": "",
-      "soldOut": false,
-      "category": "original",
-      "shipProfile": "flat",
-      "coverInRows": true,
-      "rowCols": 4,
-      "year": "2019",
-      "descriptionEn": "The Three Graces Pixel Props 09 (2019) is a painting first shown in the solo exhibition PIXEL PROMETHEUS THE THREE GRACES (STANDARD.a + Superellipse Gallery, Seoul, 2019). It belongs to a series that renders parts of the faces and bodies of the Three Graces in pixels.",
-      "original": {
-        "workId": "w-1790766011679-go31v",
-        "image": "./images/w-1790766011679-go31v-p-1790798504927-gvx9u-edf784d7.jpg"
-      },
-      "author": "",
-      "authorEn": "",
-      "hidden": false
-    },
-    {
-      "id": "s-1790773205085-h4d9d",
-      "title": "The Three Graces Pixel Props 07",
-      "cover": "./images/s-1790773205085-h4d9d-cover-e6d087eb.jpg",
-      "description": "〈The Three Graces Pixel Props 07〉(2019)는 개인전 《PIXEL PROMETHEUS THE THREE GRACES》(STANDARD.a + Superellipse Gallery, 서울, 2019)에서 선보인 작품입니다.\n삼미신의 얼굴과 몸의 일부를 픽셀로 옮긴 연작 가운데 한 점입니다.",
-      "slug": "the-three-graces-pixel-props-07",
-      "photoRows": [
-        {
-          "id": "rowc-s-1790773205085-h4d9d-f90d17",
-          "cols": 1,
-          "photos": [
-            {
-              "id": "pc-s-1790773205085-h4d9d-f90d17",
-              "image": "./images/s-1790773205085-h4d9d-cover-e6d087eb.jpg",
-              "caption": ""
-            }
-          ]
-        },
-        {
-          "id": "row-1791252610794-jjox7",
-          "cols": 1,
-          "photos": [
-            {
-              "id": "p-1791252610794-6hfdu",
-              "image": "./images/w-1790766011679-go31v-p-1790766278961-3rlwe-dba4843a.jpg",
-              "caption": ""
-            }
-          ]
-        }
-      ],
-      "spec1": "15 × 15 cm",
-      "spec2": "Oil on canvas",
-      "edition": "Unique work",
-      "priceKrw": "500000",
-      "priceUsd": "400",
-      "buyKr": "",
-      "buyUs": "",
-      "soldOut": false,
-      "category": "original",
-      "shipProfile": "flat",
-      "coverInRows": true,
-      "rowCols": 4,
-      "year": "2019",
-      "descriptionEn": "The Three Graces Pixel Props 07 (2019) is a painting first shown in the solo exhibition PIXEL PROMETHEUS THE THREE GRACES (STANDARD.a + Superellipse Gallery, Seoul, 2019). It belongs to a series that renders parts of the faces and bodies of the Three Graces in pixels.",
-      "original": {
-        "workId": "w-1790766011679-go31v",
-        "image": "./images/w-1790766011679-go31v-p-1790798512648-k2mct-be998c1d.jpg"
-      },
-      "author": "",
-      "authorEn": "",
-      "hidden": false
-    },
-    {
       "id": "s-1790774155257-fht69",
       "title": "SD Zodiac – Helios",
       "cover": "./images/w5-p-1788445603485-941r0.jpg",
@@ -4353,6 +4134,225 @@
       "inquiryOnly": true,
       "hidden": false,
       "rowAlone": true
+    },
+    {
+      "id": "s-1790770248545-hgcaz",
+      "title": "The Three Graces Pixel Props 05",
+      "cover": "./images/s-1790770248545-hgcaz-cover-e0104b1f.jpg",
+      "description": "〈The Three Graces Pixel Props 05〉(2019)는 개인전 《PIXEL PROMETHEUS THE THREE GRACES》(STANDARD.a + Superellipse Gallery, 서울, 2019)에서 선보인 작품입니다.\n삼미신의 얼굴과 몸의 일부를 픽셀로 옮긴 연작 가운데 한 점입니다.",
+      "slug": "the-three-graces-pixel-props-05",
+      "photoRows": [
+        {
+          "id": "rowc-s-1790770248545-hgcaz-4a8bfa",
+          "cols": 1,
+          "photos": [
+            {
+              "id": "pc-s-1790770248545-hgcaz-4a8bfa",
+              "image": "./images/s-1790770248545-hgcaz-cover-e0104b1f.jpg",
+              "caption": ""
+            }
+          ]
+        },
+        {
+          "id": "row-1790770289986-xbl0h",
+          "cols": 1,
+          "photos": [
+            {
+              "id": "p-1790770289986-097o0",
+              "image": "./images/w-1790766011679-go31v-p-1790798114177-wlw8x-b702a6ed.jpg",
+              "caption": ""
+            }
+          ]
+        },
+        {
+          "id": "row-1791253688368-50fr7",
+          "cols": 1,
+          "photos": [
+            {
+              "id": "p-1791253688368-w9zql",
+              "image": "./images/w-1790766011679-go31v-p-1790766278961-3rlwe-dba4843a.jpg",
+              "caption": ""
+            }
+          ]
+        }
+      ],
+      "spec1": "15 × 15 cm",
+      "spec2": "Oil on canvas",
+      "edition": "Unique work",
+      "priceKrw": "500000",
+      "priceUsd": "400",
+      "buyKr": "",
+      "buyUs": "",
+      "soldOut": false,
+      "category": "original",
+      "shipProfile": "flat",
+      "coverInRows": true,
+      "rowCols": 4,
+      "year": "2019",
+      "descriptionEn": "The Three Graces Pixel Props 05 (2019) is a painting first shown in the solo exhibition PIXEL PROMETHEUS THE THREE GRACES (STANDARD.a + Superellipse Gallery, Seoul, 2019). It belongs to a series that renders parts of the faces and bodies of the Three Graces in pixels.",
+      "original": {
+        "workId": "w-1790766011679-go31v",
+        "image": "./images/w-1790766011679-go31v-p-1790798114177-wlw8x-b702a6ed.jpg"
+      },
+      "author": "",
+      "authorEn": "",
+      "hidden": false
+    },
+    {
+      "id": "s-1790770433538-xp87a",
+      "title": "The Three Graces Pixel Props 08",
+      "cover": "./images/s-1790770433538-xp87a-cover-d307e54f.jpg",
+      "description": "〈The Three Graces Pixel Props 08〉(2019)는 개인전 《PIXEL PROMETHEUS THE THREE GRACES》(STANDARD.a + Superellipse Gallery, 서울, 2019)에서 선보인 작품입니다.\n삼미신의 얼굴과 몸의 일부를 픽셀로 옮긴 연작 가운데 한 점입니다.",
+      "slug": "the-three-graces-pixel-props-08",
+      "photoRows": [
+        {
+          "id": "rowc-s-1790770433538-xp87a-11a5c6",
+          "cols": 1,
+          "photos": [
+            {
+              "id": "pc-s-1790770433538-xp87a-11a5c6",
+              "image": "./images/s-1790770433538-xp87a-cover-d307e54f.jpg",
+              "caption": ""
+            }
+          ]
+        },
+        {
+          "id": "row-1791252656118-9rgro",
+          "cols": 1,
+          "photos": [
+            {
+              "id": "p-1791252656118-zo4jy",
+              "image": "./images/w-1790766011679-go31v-p-1790766278961-3rlwe-dba4843a.jpg",
+              "caption": ""
+            }
+          ]
+        }
+      ],
+      "spec1": "15 × 15 cm",
+      "spec2": "Oil on canvas",
+      "edition": "Unique work",
+      "priceKrw": "500000",
+      "priceUsd": "400",
+      "buyKr": "",
+      "buyUs": "",
+      "soldOut": false,
+      "category": "original",
+      "shipProfile": "flat",
+      "coverInRows": true,
+      "rowCols": 4,
+      "year": "2019",
+      "descriptionEn": "The Three Graces Pixel Props 08 (2019) is a painting first shown in the solo exhibition PIXEL PROMETHEUS THE THREE GRACES (STANDARD.a + Superellipse Gallery, Seoul, 2019). It belongs to a series that renders parts of the faces and bodies of the Three Graces in pixels.",
+      "original": {
+        "workId": "w-1790766011679-go31v",
+        "image": "./images/w-1790766011679-go31v-p-1790797739836-pynr4-16dc435e.jpg"
+      },
+      "author": "",
+      "authorEn": "",
+      "hidden": false
+    },
+    {
+      "id": "s-1790770458879-rgl4h",
+      "title": "The Three Graces Pixel Props 09",
+      "cover": "./images/s-1790770458879-rgl4h-cover-4b98cd69.jpg",
+      "description": "〈The Three Graces Pixel Props 09〉(2019)는 개인전 《PIXEL PROMETHEUS THE THREE GRACES》(STANDARD.a + Superellipse Gallery, 서울, 2019)에서 선보인 작품입니다.\n삼미신의 얼굴과 몸의 일부를 픽셀로 옮긴 연작 가운데 한 점입니다.",
+      "slug": "the-three-graces-pixel-props-09",
+      "photoRows": [
+        {
+          "id": "rowc-s-1790770458879-rgl4h-e5abda",
+          "cols": 1,
+          "photos": [
+            {
+              "id": "pc-s-1790770458879-rgl4h-e5abda",
+              "image": "./images/s-1790770458879-rgl4h-cover-4b98cd69.jpg",
+              "caption": ""
+            }
+          ]
+        },
+        {
+          "id": "row-1791252630823-ojtir",
+          "cols": 1,
+          "photos": [
+            {
+              "id": "p-1791252630823-ahmps",
+              "image": "./images/w-1790766011679-go31v-p-1790766278961-3rlwe-dba4843a.jpg",
+              "caption": ""
+            }
+          ]
+        }
+      ],
+      "spec1": "15 × 15 cm",
+      "spec2": "Oil on canvas",
+      "edition": "Unique work",
+      "priceKrw": "500000",
+      "priceUsd": "400",
+      "buyKr": "",
+      "buyUs": "",
+      "soldOut": false,
+      "category": "original",
+      "shipProfile": "flat",
+      "coverInRows": true,
+      "rowCols": 4,
+      "year": "2019",
+      "descriptionEn": "The Three Graces Pixel Props 09 (2019) is a painting first shown in the solo exhibition PIXEL PROMETHEUS THE THREE GRACES (STANDARD.a + Superellipse Gallery, Seoul, 2019). It belongs to a series that renders parts of the faces and bodies of the Three Graces in pixels.",
+      "original": {
+        "workId": "w-1790766011679-go31v",
+        "image": "./images/w-1790766011679-go31v-p-1790798504927-gvx9u-edf784d7.jpg"
+      },
+      "author": "",
+      "authorEn": "",
+      "hidden": false
+    },
+    {
+      "id": "s-1790773205085-h4d9d",
+      "title": "The Three Graces Pixel Props 07",
+      "cover": "./images/s-1790773205085-h4d9d-cover-e6d087eb.jpg",
+      "description": "〈The Three Graces Pixel Props 07〉(2019)는 개인전 《PIXEL PROMETHEUS THE THREE GRACES》(STANDARD.a + Superellipse Gallery, 서울, 2019)에서 선보인 작품입니다.\n삼미신의 얼굴과 몸의 일부를 픽셀로 옮긴 연작 가운데 한 점입니다.",
+      "slug": "the-three-graces-pixel-props-07",
+      "photoRows": [
+        {
+          "id": "rowc-s-1790773205085-h4d9d-f90d17",
+          "cols": 1,
+          "photos": [
+            {
+              "id": "pc-s-1790773205085-h4d9d-f90d17",
+              "image": "./images/s-1790773205085-h4d9d-cover-e6d087eb.jpg",
+              "caption": ""
+            }
+          ]
+        },
+        {
+          "id": "row-1791252610794-jjox7",
+          "cols": 1,
+          "photos": [
+            {
+              "id": "p-1791252610794-6hfdu",
+              "image": "./images/w-1790766011679-go31v-p-1790766278961-3rlwe-dba4843a.jpg",
+              "caption": ""
+            }
+          ]
+        }
+      ],
+      "spec1": "15 × 15 cm",
+      "spec2": "Oil on canvas",
+      "edition": "Unique work",
+      "priceKrw": "500000",
+      "priceUsd": "400",
+      "buyKr": "",
+      "buyUs": "",
+      "soldOut": false,
+      "category": "original",
+      "shipProfile": "flat",
+      "coverInRows": true,
+      "rowCols": 4,
+      "year": "2019",
+      "descriptionEn": "The Three Graces Pixel Props 07 (2019) is a painting first shown in the solo exhibition PIXEL PROMETHEUS THE THREE GRACES (STANDARD.a + Superellipse Gallery, Seoul, 2019). It belongs to a series that renders parts of the faces and bodies of the Three Graces in pixels.",
+      "original": {
+        "workId": "w-1790766011679-go31v",
+        "image": "./images/w-1790766011679-go31v-p-1790798512648-k2mct-be998c1d.jpg"
+      },
+      "author": "",
+      "authorEn": "",
+      "hidden": false
     },
     {
       "id": "s-1793361286578-y3ojg",
