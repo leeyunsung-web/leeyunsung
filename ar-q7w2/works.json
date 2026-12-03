@@ -730,6 +730,38 @@
    "glb": "glb/s-1796294466673-f0lgb.glb",
    "thumb": "tex/t/s-1796294466673-f0lgb.jpg",
    "usdz": "usdz/s-1796294466673-f0lgb.usdz"
+  },
+  {
+   "id": "s-1796294786323-9pq1i",
+   "title": "Torso 12",
+   "year": "2023",
+   "kind": "original",
+   "h": 1.62,
+   "w": 1.3,
+   "medium": "Oil on canvas",
+   "size": "162 × 130 cm",
+   "tex": "tex/s-1796294786323-9pq1i.jpg",
+   "url": "/shop/torso-12/",
+   "hidden": true,
+   "glb": "glb/s-1796294786323-9pq1i.glb",
+   "thumb": "tex/t/s-1796294786323-9pq1i.jpg",
+   "usdz": "usdz/s-1796294786323-9pq1i.usdz"
+  },
+  {
+   "id": "s-1796294786324-p0943",
+   "title": "Torso 13",
+   "year": "2024",
+   "kind": "original",
+   "h": 1.62,
+   "w": 1.3,
+   "medium": "Oil on canvas",
+   "size": "162 × 130 cm",
+   "tex": "tex/s-1796294786324-p0943.jpg",
+   "url": "/shop/torso-13/",
+   "hidden": true,
+   "glb": "glb/s-1796294786324-p0943.glb",
+   "thumb": "tex/t/s-1796294786324-p0943.jpg",
+   "usdz": "usdz/s-1796294786324-p0943.usdz"
   }
  ]
 }
