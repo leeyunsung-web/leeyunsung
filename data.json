@@ -4856,12 +4856,12 @@
           "photos": [
             {
               "id": "p-1793520000001-mdtrn",
-              "image": "./images/medusa-silver-turnaround-poster.jpg",
+              "image": "./images/medusa-silver-turnaround-poster.jpg?v=1210",
               "caption": "3D rendering",
               "video": {
-                "src": "./media/medusa-silver-turnaround.mp4",
-                "ratio": "1:1",
-                "poster": "./images/medusa-silver-turnaround-poster.jpg"
+                "src": "./media/medusa-silver-turnaround.mp4?v=1210",
+                "ratio": "4:3",
+                "poster": "./images/medusa-silver-turnaround-poster.jpg?v=1210"
               }
             }
           ]
