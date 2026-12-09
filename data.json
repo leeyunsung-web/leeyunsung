@@ -4859,8 +4859,8 @@
               "image": "./images/medusa-silver-turnaround-poster.jpg",
               "caption": "3D rendering",
               "video": {
-                "src": "./media/medusa-silver-turnaround.mp4?v=1210",
-                "ratio": "4:3",
+                "src": "./media/medusa-silver-turnaround.mp4",
+                "ratio": "1:1",
                 "poster": "./images/medusa-silver-turnaround-poster.jpg"
               }
             }
