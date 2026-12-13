@@ -36,23 +36,28 @@ h2{font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;
 <body>
 <main>
   <p class="brand"><a href="/">LEE YUNSUNG</a></p>
-  <div class="kicker"><span>Studio Update</span><span>November 26, 2026</span></div>
-
+  <div class="kicker"><span>Studio Update</span><span>December 14, 2026</span></div>
   <h1>Torso Sculpture 01 (50 cm, White)</h1>
-  <p class="cap">In progress · Painted 3D-printed resin</p>
-
-  <p class="desc">The 3D printing studio has completed the print, and it has arrived safely at my studio. Next, I will fill the holes, refine the surface, and paint the sculpture. I will post an update here once it is finished and ready to ship.</p>
-
+  <p class="cap">Completed · Painted 3D-printed resin · Edition 1/10</p>
+  <p class="desc">The sculpture is complete. The surface has been refined and the piece has been painted. Due to my exhibition schedule, I will be in Xi'an, China, until December 19. As soon as I return, I will pack the sculpture carefully and ship it to you.</p>
   <ol class="steps">
     <li class="done"><span>3D printing</span><span class="s">Completed</span></li>
-    <li class="now"><span>Filling holes and refining the surface</span><span class="s">Next</span></li>
-    <li><span>Painting</span><span class="s">Upcoming</span></li>
-    <li class="now"><span>Shipping crate and foam inserts</span><span class="s">Testing samples</span></li>
-    <li><span>Packing and shipping</span><span class="s">Upcoming</span></li>
+    <li class="done"><span>Filling holes and refining the surface</span><span class="s">Completed</span></li>
+    <li class="done"><span>Painting</span><span class="s">Completed</span></li>
+    <li class="now"><span>Shipping crate and foam inserts</span><span class="s">Next</span></li>
+    <li class="now"><span>Packing and shipping</span><span class="s">After December 19</span></li>
   </ol>
-
   <div class="gal">
-    <figure><img src="p1.jpg" width="1200" height="1600" alt="Torso Sculpture 01, raw 3D print with head attached, before finishing"><figcaption>The raw print, assembled, before finishing and painting.</figcaption></figure>
+    <figure><video src="finished.mp4" poster="finished-poster.jpg" width="720" height="1060" muted playsinline loop autoplay preload="metadata"></video><figcaption>The finished sculpture, seen from all sides.</figcaption></figure>
+    <figure><img src="f1.jpg" width="1200" height="1712" alt="Torso Sculpture 01, finished, front view" loading="lazy"><figcaption>Front view.</figcaption></figure>
+    <figure><img src="f2.jpg" width="1200" height="1600" alt="Torso Sculpture 01, finished, back view showing the hair" loading="lazy"><figcaption>Back view.</figcaption></figure>
+    <figure><img src="f3.jpg" width="1200" height="1600" alt="Torso Sculpture 01, finished, side view" loading="lazy"><figcaption>Side view.</figcaption></figure>
+  </div>
+
+  <h2>November 26, 2026</h2>
+  <p class="desc">The 3D printing studio has completed the print, and it has arrived safely at my studio. Next, I will fill the holes, refine the surface, and paint the sculpture. I will post an update here once it is finished and ready to ship.</p>
+  <div class="gal">
+    <figure><img src="p1.jpg" width="1200" height="1600" loading="lazy" alt="Torso Sculpture 01, raw 3D print with head attached, before finishing"><figcaption>The raw print, assembled, before finishing and painting.</figcaption></figure>
     <figure><img src="p2.jpg" width="1200" height="1600" alt="Torso Sculpture 01, body part of the raw print" loading="lazy"><figcaption>The body, printed as a separate part.</figcaption></figure>
     <figure><img src="p3.jpg" width="1200" height="1600" alt="Torso Sculpture 01, head and hair part of the raw print" loading="lazy"><figcaption>The head and hair. The holes and joints will be filled and smoothed.</figcaption></figure>
     <figure><img src="p4.jpg" width="1200" height="1600" alt="Close-up of the face of the raw print" loading="lazy"><figcaption>Close-up of the face, before surface finishing.</figcaption></figure>
@@ -66,5 +71,18 @@ h2{font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;
 
   <p class="foot">This page is shared privately with collectors of this edition. Questions are always welcome at <a href="mailto:reyunsung@gmail.com">reyunsung@gmail.com</a>.</p>
 </main>
+<script>
+(function(){var API="https://leeyunsung-shop.nu-layer.workers.dev/api/preview/DYSqK8O70TMj0YnOV9yn/ev",d="",Q=[],t0=Date.now(),mx=0,vp=0;
+try{if(localStorage.getItem("lysNoTrack")==="1"||localStorage.getItem("leeArchiveMasterOn_v2"))return;d=localStorage.getItem("lysPvDev")||"";if(!/^[A-Za-z0-9]{8,40}$/.test(d)){d=Math.random().toString(36).slice(2,10)+Date.now().toString(36);localStorage.setItem("lysPvDev",d)}}catch(e){d=Math.random().toString(36).slice(2,12)}
+function send(b){if(!Q.length)return;var body=JSON.stringify({d:d,ev:Q.splice(0,40)});try{if(b&&navigator.sendBeacon){navigator.sendBeacon(API,new Blob([body],{type:"text/plain"}));return}}catch(e){}fetch(API,{method:"POST",body:body,keepalive:true}).catch(function(){})}
+function ev(n,x,v){Q.push([n,x||"progress",v||0])}
+ev("view","progress");send();
+addEventListener("scroll",function(){var h=document.documentElement,p=Math.round((h.scrollTop+innerHeight)/h.scrollHeight*100);if(p>=mx+25){mx=Math.min(100,p-p%25);ev("scroll","progress",mx);send()}},{passive:true});
+document.querySelectorAll("video").forEach(function(v){v.addEventListener("playing",function(){if(vp)return;vp=1;ev("video",v.getAttribute("src"));send()})});
+document.querySelectorAll(".gal img").forEach(function(i){i.addEventListener("click",function(){ev("photo",i.getAttribute("src"));send()})});
+var gone=0;function bye(){if(gone)return;gone=1;ev("leave","progress",Math.round((Date.now()-t0)/1000));send(true)}
+addEventListener("pagehide",bye);document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")bye();else gone=0});
+})();
+</script>
 </body>
 </html>
