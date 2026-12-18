@@ -101,7 +101,7 @@ def main():
         if cur and os.path.exists(A + cur['glb']) and (state.get(oid) in (None, s)):
             if state.get(oid) is None: state[oid] = s          # 기존 파일은 그대로 두고 기준값만 기록
             for k, v in meta.items():
-                if v and cur.get(k) != v and not (k == 'title' and False):
+                if (v or k == 'hidden') and cur.get(k) != v:   # 공개로 바뀐 것(hidden=False)도 반영
                     cur[k] = v; changed.append(f'{oid} {k}')
             continue
         img, (iw, ih) = tex_bytes(cp)
