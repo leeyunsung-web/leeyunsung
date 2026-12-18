@@ -107,7 +107,7 @@
    "size": "45 × 45 cm",
    "tex": "tex/s-1790778508840-1dfbv.jpg",
    "url": "/shop/sd-zodiac-aries/",
-   "hidden": true,
+   "hidden": false,
    "glb": "glb/s-1790778508840-1dfbv.glb",
    "thumb": "tex/t/s-1790778508840-1dfbv.jpg",
    "usdz": "usdz/s-1790778508840-1dfbv.usdz"
@@ -123,7 +123,7 @@
    "size": "45 × 45 cm",
    "tex": "tex/s-1790774155257-fht69.jpg",
    "url": "/shop/sd-zodiac-helios/",
-   "hidden": true,
+   "hidden": false,
    "glb": "glb/s-1790774155257-fht69.glb",
    "thumb": "tex/t/s-1790774155257-fht69.jpg",
    "usdz": "usdz/s-1790774155257-fht69.usdz"
@@ -139,7 +139,7 @@
    "size": "45 × 45 cm",
    "tex": "tex/s-1790778537358-887zs.jpg",
    "url": "/shop/sd-zodiac-pisces/",
-   "hidden": true,
+   "hidden": false,
    "glb": "glb/s-1790778537358-887zs.glb",
    "thumb": "tex/t/s-1790778537358-887zs.jpg",
    "usdz": "usdz/s-1790778537358-887zs.usdz"
@@ -678,7 +678,7 @@
    "size": "53 × 45 cm",
    "tex": "tex/s-1796294466670-12xvr.jpg",
    "url": "/shop/aries-2022/",
-   "hidden": true,
+   "hidden": false,
    "glb": "glb/s-1796294466670-12xvr.glb",
    "thumb": "tex/t/s-1796294466670-12xvr.jpg",
    "usdz": "usdz/s-1796294466670-12xvr.usdz"
@@ -694,7 +694,7 @@
    "size": "53 × 45 cm",
    "tex": "tex/s-1796294466671-g1gjq.jpg",
    "url": "/shop/gemini-2022/",
-   "hidden": true,
+   "hidden": false,
    "glb": "glb/s-1796294466671-g1gjq.glb",
    "thumb": "tex/t/s-1796294466671-g1gjq.jpg",
    "usdz": "usdz/s-1796294466671-g1gjq.usdz"
@@ -710,7 +710,7 @@
    "size": "53 × 45 cm",
    "tex": "tex/s-1796294466672-pmdgw.jpg",
    "url": "/shop/scorpio-2022/",
-   "hidden": true,
+   "hidden": false,
    "glb": "glb/s-1796294466672-pmdgw.glb",
    "thumb": "tex/t/s-1796294466672-pmdgw.jpg",
    "usdz": "usdz/s-1796294466672-pmdgw.usdz"
@@ -726,7 +726,7 @@
    "size": "60 × 73 cm",
    "tex": "tex/s-1796294466673-f0lgb.jpg",
    "url": "/shop/wrath-of-helios-2022/",
-   "hidden": true,
+   "hidden": false,
    "glb": "glb/s-1796294466673-f0lgb.glb",
    "thumb": "tex/t/s-1796294466673-f0lgb.jpg",
    "usdz": "usdz/s-1796294466673-f0lgb.usdz"
@@ -742,7 +742,7 @@
    "size": "162 × 130 cm",
    "tex": "tex/s-1796294786323-9pq1i.jpg",
    "url": "/shop/torso-12/",
-   "hidden": true,
+   "hidden": false,
    "glb": "glb/s-1796294786323-9pq1i.glb",
    "thumb": "tex/t/s-1796294786323-9pq1i.jpg",
    "usdz": "usdz/s-1796294786323-9pq1i.usdz"
@@ -758,7 +758,7 @@
    "size": "162 × 130 cm",
    "tex": "tex/s-1796294786324-p0943.jpg",
    "url": "/shop/torso-13/",
-   "hidden": true,
+   "hidden": false,
    "glb": "glb/s-1796294786324-p0943.glb",
    "thumb": "tex/t/s-1796294786324-p0943.jpg",
    "usdz": "usdz/s-1796294786324-p0943.usdz"
