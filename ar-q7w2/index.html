@@ -47,6 +47,10 @@ model-viewer{flex:1;width:100%;background:linear-gradient(#efeeea,#e3e1dc);--pos
 #tune .btns button{border:1px solid var(--ink);background:#fff;color:var(--ink);border-radius:999px;padding:7px 14px;font-size:12px;cursor:pointer}
 #tune .btns button.pri{background:var(--ink);color:#fff}
 #tune .info{color:var(--soft);font-size:12px}
+#frameSel{position:absolute;left:50%;bottom:calc(98px + env(safe-area-inset-bottom));transform:translateX(-50%);display:flex;gap:2px;background:rgba(255,255,255,.92);border:1px solid var(--line);border-radius:999px;padding:3px;font-size:12px;white-space:nowrap}
+#frameSel button{all:unset;cursor:pointer;padding:6px 14px;border-radius:999px;color:var(--ink);line-height:1.25;text-align:center}
+#frameSel button small{display:block;font-size:10px;opacity:.7}
+#frameSel button[aria-pressed=true]{background:var(--ink);color:#fff}
 #lock{max-width:520px;margin:80px auto;text-align:center;color:var(--soft);font-size:14px;display:none}
 </style>
 </head>
@@ -64,6 +68,7 @@ model-viewer{flex:1;width:100%;background:linear-gradient(#efeeea,#e3e1dc);--pos
     environment-image="neutral" exposure="1" shadow-intensity="0" camera-orbit="0deg 90deg auto" min-camera-orbit="-55deg 55deg auto" max-camera-orbit="55deg 125deg auto" interaction-prompt="none">
     <button slot="ar-button" id="arBtn">View on your wall<small>내 벽에 걸어 보기 (AR)</small></button>
   </model-viewer>
+  <div id="frameSel" hidden><button type="button" data-f="classic" aria-pressed="true">Classic frame<small>기본 액자</small></button><button type="button" data-f="slim" aria-pressed="false">Slim frame<small>얇은 액자</small></button></div>
   <div class="note" id="noAR" hidden>AR opens on a phone or tablet.<br>휴대폰이나 태블릿에서 이 페이지를 열어 주세요.</div>
   <div class="note" id="inApp" hidden><span id="inAppMsg"></span><br><button id="extBtn" type="button" style="margin-top:8px;border:0;background:#1d1c1a;color:#fff;border-radius:999px;padding:9px 16px;font-size:13px" hidden>Open in browser · 브라우저로 열기</button></div>
   <div id="tune" hidden>
@@ -99,11 +104,15 @@ model-viewer{flex:1;width:100%;background:linear-gradient(#efeeea,#e3e1dc);--pos
     document.getElementById('arBtn').firstChild.textContent=x.floor?'View in your space':'View on your wall'; document.querySelector('#arBtn small').textContent=x.floor?'내 공간에 놓아 보기 (AR)':'내 벽에 걸어 보기 (AR)';
     mv.setAttribute('environment-image',x.floor?(x.id==='s-1793370000000-mdsv1'?'env_medusa.jpg':'env_torso.jpg'):'neutral');   // sculptures: the gallery room's light, with the gallery's contrast for each material
     mv.setAttribute('shadow-intensity',x.floor?'0.7':'0'); mv.setAttribute('shadow-softness',x.floor?'0.8':'1'); mv.setAttribute('tone-mapping','neutral'); mv.setAttribute('exposure',x.id==='s-1793370000000-mdsv1'?'0.85':'1');
-    if(trLast!==x.id){ trLast=x.id; tr('ar_open',x.title); } cur=x; mv.setAttribute('ios-src',x.usdz||''); mv.src=x.glb; siteReady.then(function(){ buildTune(x); }); mv.alt=x.title+' by Lee Yunsung';
-    var ql=document.getElementById('qlLink'); ql.href=(x.usdz||'')+'#allowsContentScaling=0';
+    if(trLast!==x.id){ trLast=x.id; tr('ar_open',x.title); } cur=x; var fs=document.getElementById('frameSel'); fs.hidden=!x.glbS; var sl=!!x.glbS&&frameOf()==='slim'; fs.querySelectorAll('button').forEach(function(b){ b.setAttribute('aria-pressed',String((b.dataset.f==='slim')===sl)); });
+    mv.setAttribute('ios-src',(sl?x.usdzS:x.usdz)||''); mv.src=sl?x.glbS:x.glb; siteReady.then(function(){ buildTune(x); }); mv.alt=x.title+' by Lee Yunsung';
+    var ql=document.getElementById('qlLink'); ql.href=((sl?x.usdzS:x.usdz)||'')+'#allowsContentScaling=0';
     if(push) history.pushState({id:x.id},'','?id='+encodeURIComponent(x.id));
     setTimeout(arFallback,1200);
   }
+  // poster frame choice (2026-12-19): classic or slim, remembered on this device
+  function frameOf(){ try{ return localStorage.getItem('lys-ar-frame')==='slim'?'slim':'classic'; }catch(e){ return 'classic'; } }
+  document.querySelectorAll('#frameSel button').forEach(function(b){ b.onclick=function(){ try{ localStorage.setItem('lys-ar-frame',b.dataset.f); }catch(e){} if(cur) open(cur,false); }; });
   // AR everywhere: Safari / Chrome / Edge / Firefox on iPhone use the ready-made Quick Look file, Android uses Scene Viewer or WebXR;
   // in-app browsers (KakaoTalk, Instagram, NAVER, LINE, Facebook) cannot open the camera view, so we offer the outside browser
   var UA=navigator.userAgent, IOS=/iPad|iPhone|iPod/.test(UA)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1), MOBILE=IOS||/Android/i.test(UA);
