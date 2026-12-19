@@ -3470,7 +3470,27 @@
     "shop/torso-07-art-poster/index.html",
     "en/shop/torso-07-art-poster/index.html",
     "shop/torso-09-art-poster/index.html",
-    "en/shop/torso-09-art-poster/index.html"
+    "en/shop/torso-09-art-poster/index.html",
+    "shop/avalokita-auspicious-clouds/index.html",
+    "en/shop/avalokita-auspicious-clouds/index.html",
+    "shop/avalokita-mandala/index.html",
+    "en/shop/avalokita-mandala/index.html",
+    "shop/avalokita-thousand-hands/index.html",
+    "en/shop/avalokita-thousand-hands/index.html",
+    "shop/avalokita-peach-blossom/index.html",
+    "en/shop/avalokita-peach-blossom/index.html",
+    "shop/avalokita-crown-of-hours/index.html",
+    "en/shop/avalokita-crown-of-hours/index.html",
+    "shop/avalokita-white-lotus/index.html",
+    "en/shop/avalokita-white-lotus/index.html",
+    "shop/avalokita-golden-crown/index.html",
+    "en/shop/avalokita-golden-crown/index.html",
+    "shop/avalokita-golden-curls/index.html",
+    "en/shop/avalokita-golden-curls/index.html",
+    "shop/avalokita-spring-dawn/index.html",
+    "en/shop/avalokita-spring-dawn/index.html",
+    "shop/avalokita-bright-mirror/index.html",
+    "en/shop/avalokita-bright-mirror/index.html"
   ],
   "shop": [
     {
@@ -6286,6 +6306,426 @@
       "descriptionEn": "A poster edition of Laocoon (2010), originally produced and released as a limited edition in 2021. To mark the relaunch of the website, the remaining prints are now available once again."
     },
     {
+      "id": "s-1797645902720-jresm",
+      "title": "Avalokita: Auspicious Clouds",
+      "author": "",
+      "authorEn": "",
+      "year": "2026",
+      "cover": "./images/w-1797169576773-imixu-p-1797169576774-t71md-9eef3273.png",
+      "description": "〈Avalokita: Auspicious Clouds〉(2026)는 관음보살을 픽셀로 그린 〈Avalokita〉 연작의 에디션입니다.\n종이에 아카이벌 피그먼트 프린트로 찍은 열 장 한정 에디션입니다.\n이미지 50 × 37.5 cm, 종이 60 × 50 cm.",
+      "slug": "avalokita-auspicious-clouds",
+      "photoRows": [
+        {
+          "id": "rowc-s-1797645902720-jresm-y400o",
+          "cols": 1,
+          "photos": [
+            {
+              "id": "pc-s-1797645902720-jresm-kwiq8",
+              "image": "./images/w-1797169576773-imixu-p-1797169576774-t71md-9eef3273.png",
+              "caption": ""
+            }
+          ]
+        }
+      ],
+      "spec1": "60 × 50 cm",
+      "spec2": "Archival pigment print on paper",
+      "edition": "Edition of 10",
+      "priceKrw": "",
+      "priceUsd": "",
+      "buyKr": "",
+      "buyUs": "",
+      "soldOut": false,
+      "hidden": false,
+      "rowCols": 5,
+      "category": "edition",
+      "shipProfile": "tube",
+      "coverInRows": true,
+      "descriptionEn": "Avalokita: Auspicious Clouds (2026) is an edition from Avalokita, a series that depicts the bodhisattva Avalokiteśvara in pixels.\nArchival pigment print on paper, in an edition of 10.\nImage 50 × 37.5 cm, sheet 60 × 50 cm.",
+      "original": {
+        "workId": "w-1797169576773-imixu",
+        "image": "./images/w-1797169576773-imixu-p-1797169576774-t71md-9eef3273.png"
+      },
+      "inquiryOnly": true
+    },
+    {
+      "id": "s-1797645902721-xthdr",
+      "title": "Avalokita: Mandala",
+      "author": "",
+      "authorEn": "",
+      "year": "2026",
+      "cover": "./images/w-1797169576773-imixu-p-1797169576775-k7303-30fbcd76.png",
+      "description": "〈Avalokita: Mandala〉(2026)는 관음보살을 픽셀로 그린 〈Avalokita〉 연작의 에디션입니다.\n종이에 아카이벌 피그먼트 프린트로 찍은 열 장 한정 에디션입니다.\n이미지 50 × 37.5 cm, 종이 60 × 50 cm.",
+      "slug": "avalokita-mandala",
+      "photoRows": [
+        {
+          "id": "rowc-s-1797645902721-xthdr-rh0mg",
+          "cols": 1,
+          "photos": [
+            {
+              "id": "pc-s-1797645902721-xthdr-bu87c",
+              "image": "./images/w-1797169576773-imixu-p-1797169576775-k7303-30fbcd76.png",
+              "caption": ""
+            }
+          ]
+        }
+      ],
+      "spec1": "60 × 50 cm",
+      "spec2": "Archival pigment print on paper",
+      "edition": "Edition of 10",
+      "priceKrw": "",
+      "priceUsd": "",
+      "buyKr": "",
+      "buyUs": "",
+      "soldOut": false,
+      "hidden": false,
+      "rowCols": 5,
+      "category": "edition",
+      "shipProfile": "tube",
+      "coverInRows": true,
+      "descriptionEn": "Avalokita: Mandala (2026) is an edition from Avalokita, a series that depicts the bodhisattva Avalokiteśvara in pixels.\nArchival pigment print on paper, in an edition of 10.\nImage 50 × 37.5 cm, sheet 60 × 50 cm.",
+      "original": {
+        "workId": "w-1797169576773-imixu",
+        "image": "./images/w-1797169576773-imixu-p-1797169576775-k7303-30fbcd76.png"
+      },
+      "inquiryOnly": true
+    },
+    {
+      "id": "s-1797645902722-898zq",
+      "title": "Avalokita: Thousand Hands",
+      "author": "",
+      "authorEn": "",
+      "year": "2026",
+      "cover": "./images/w-1797169576773-imixu-p-1797169576776-6dmw2-a8cd0a0c.png",
+      "description": "〈Avalokita: Thousand Hands〉(2026)는 관음보살을 픽셀로 그린 〈Avalokita〉 연작의 에디션입니다.\n종이에 아카이벌 피그먼트 프린트로 찍은 열 장 한정 에디션입니다.\n이미지 50 × 37.5 cm, 종이 60 × 50 cm.",
+      "slug": "avalokita-thousand-hands",
+      "photoRows": [
+        {
+          "id": "rowc-s-1797645902722-898zq-ogjgj",
+          "cols": 1,
+          "photos": [
+            {
+              "id": "pc-s-1797645902722-898zq-lmvkj",
+              "image": "./images/w-1797169576773-imixu-p-1797169576776-6dmw2-a8cd0a0c.png",
+              "caption": ""
+            }
+          ]
+        }
+      ],
+      "spec1": "60 × 50 cm",
+      "spec2": "Archival pigment print on paper",
+      "edition": "Edition of 10",
+      "priceKrw": "",
+      "priceUsd": "",
+      "buyKr": "",
+      "buyUs": "",
+      "soldOut": false,
+      "hidden": false,
+      "rowCols": 5,
+      "category": "edition",
+      "shipProfile": "tube",
+      "coverInRows": true,
+      "descriptionEn": "Avalokita: Thousand Hands (2026) is an edition from Avalokita, a series that depicts the bodhisattva Avalokiteśvara in pixels.\nArchival pigment print on paper, in an edition of 10.\nImage 50 × 37.5 cm, sheet 60 × 50 cm.",
+      "original": {
+        "workId": "w-1797169576773-imixu",
+        "image": "./images/w-1797169576773-imixu-p-1797169576776-6dmw2-a8cd0a0c.png"
+      },
+      "inquiryOnly": true
+    },
+    {
+      "id": "s-1797645902723-l3w9s",
+      "title": "Avalokita: Peach Blossom",
+      "author": "",
+      "authorEn": "",
+      "year": "2026",
+      "cover": "./images/w-1797169576773-imixu-p-1797169576777-h480z-20cd08c3.png",
+      "description": "〈Avalokita: Peach Blossom〉(2026)는 관음보살을 픽셀로 그린 〈Avalokita〉 연작의 에디션입니다.\n종이에 아카이벌 피그먼트 프린트로 찍은 열 장 한정 에디션입니다.\n이미지 50 × 37.5 cm, 종이 60 × 50 cm.",
+      "slug": "avalokita-peach-blossom",
+      "photoRows": [
+        {
+          "id": "rowc-s-1797645902723-l3w9s-03kiq",
+          "cols": 1,
+          "photos": [
+            {
+              "id": "pc-s-1797645902723-l3w9s-ue0jy",
+              "image": "./images/w-1797169576773-imixu-p-1797169576777-h480z-20cd08c3.png",
+              "caption": ""
+            }
+          ]
+        }
+      ],
+      "spec1": "60 × 50 cm",
+      "spec2": "Archival pigment print on paper",
+      "edition": "Edition of 10",
+      "priceKrw": "",
+      "priceUsd": "",
+      "buyKr": "",
+      "buyUs": "",
+      "soldOut": false,
+      "hidden": false,
+      "rowCols": 5,
+      "category": "edition",
+      "shipProfile": "tube",
+      "coverInRows": true,
+      "descriptionEn": "Avalokita: Peach Blossom (2026) is an edition from Avalokita, a series that depicts the bodhisattva Avalokiteśvara in pixels.\nArchival pigment print on paper, in an edition of 10.\nImage 50 × 37.5 cm, sheet 60 × 50 cm.",
+      "original": {
+        "workId": "w-1797169576773-imixu",
+        "image": "./images/w-1797169576773-imixu-p-1797169576777-h480z-20cd08c3.png"
+      },
+      "inquiryOnly": true
+    },
+    {
+      "id": "s-1797645902724-m8l9d",
+      "title": "Avalokita: Crown of Hours",
+      "author": "",
+      "authorEn": "",
+      "year": "2026",
+      "cover": "./images/w-1797169576773-imixu-p-1797169576778-q4l7e-8211caea.png",
+      "description": "〈Avalokita: Crown of Hours〉(2026)는 관음보살을 픽셀로 그린 〈Avalokita〉 연작의 에디션입니다.\n종이에 아카이벌 피그먼트 프린트로 찍은 열 장 한정 에디션입니다.\n이미지 44.5 × 37.5 cm, 종이 60 × 50 cm.",
+      "slug": "avalokita-crown-of-hours",
+      "photoRows": [
+        {
+          "id": "rowc-s-1797645902724-m8l9d-m9wo7",
+          "cols": 1,
+          "photos": [
+            {
+              "id": "pc-s-1797645902724-m8l9d-d9tsx",
+              "image": "./images/w-1797169576773-imixu-p-1797169576778-q4l7e-8211caea.png",
+              "caption": ""
+            }
+          ]
+        }
+      ],
+      "spec1": "60 × 50 cm",
+      "spec2": "Archival pigment print on paper",
+      "edition": "Edition of 10",
+      "priceKrw": "",
+      "priceUsd": "",
+      "buyKr": "",
+      "buyUs": "",
+      "soldOut": false,
+      "hidden": false,
+      "rowCols": 5,
+      "category": "edition",
+      "shipProfile": "tube",
+      "coverInRows": true,
+      "descriptionEn": "Avalokita: Crown of Hours (2026) is an edition from Avalokita, a series that depicts the bodhisattva Avalokiteśvara in pixels.\nArchival pigment print on paper, in an edition of 10.\nImage 44.5 × 37.5 cm, sheet 60 × 50 cm.",
+      "original": {
+        "workId": "w-1797169576773-imixu",
+        "image": "./images/w-1797169576773-imixu-p-1797169576778-q4l7e-8211caea.png"
+      },
+      "inquiryOnly": true
+    },
+    {
+      "id": "s-1797645902725-97qxe",
+      "title": "Avalokita: White Lotus",
+      "author": "",
+      "authorEn": "",
+      "year": "2026",
+      "cover": "./images/w-1797169576773-imixu-p-1797169576779-70cqd-982c5340.png",
+      "description": "〈Avalokita: White Lotus〉(2026)는 관음보살을 픽셀로 그린 〈Avalokita〉 연작의 에디션입니다.\n종이에 아카이벌 피그먼트 프린트로 찍은 열 장 한정 에디션입니다.\n이미지 44.5 × 37.5 cm, 종이 60 × 50 cm.",
+      "slug": "avalokita-white-lotus",
+      "photoRows": [
+        {
+          "id": "rowc-s-1797645902725-97qxe-z8p3z",
+          "cols": 1,
+          "photos": [
+            {
+              "id": "pc-s-1797645902725-97qxe-4o6n6",
+              "image": "./images/w-1797169576773-imixu-p-1797169576779-70cqd-982c5340.png",
+              "caption": ""
+            }
+          ]
+        }
+      ],
+      "spec1": "60 × 50 cm",
+      "spec2": "Archival pigment print on paper",
+      "edition": "Edition of 10",
+      "priceKrw": "",
+      "priceUsd": "",
+      "buyKr": "",
+      "buyUs": "",
+      "soldOut": false,
+      "hidden": false,
+      "rowCols": 5,
+      "category": "edition",
+      "shipProfile": "tube",
+      "coverInRows": true,
+      "descriptionEn": "Avalokita: White Lotus (2026) is an edition from Avalokita, a series that depicts the bodhisattva Avalokiteśvara in pixels.\nArchival pigment print on paper, in an edition of 10.\nImage 44.5 × 37.5 cm, sheet 60 × 50 cm.",
+      "original": {
+        "workId": "w-1797169576773-imixu",
+        "image": "./images/w-1797169576773-imixu-p-1797169576779-70cqd-982c5340.png"
+      },
+      "inquiryOnly": true
+    },
+    {
+      "id": "s-1797645902726-prhpj",
+      "title": "Avalokita: Golden Crown",
+      "author": "",
+      "authorEn": "",
+      "year": "2026",
+      "cover": "./images/w-1797169576773-imixu-p-1797169576780-y7w13-12d31074.png",
+      "description": "〈Avalokita: Golden Crown〉(2026)는 관음보살을 픽셀로 그린 〈Avalokita〉 연작의 에디션입니다.\n종이에 아카이벌 피그먼트 프린트로 찍은 열 장 한정 에디션입니다.\n이미지 44.5 × 37.5 cm, 종이 60 × 50 cm.",
+      "slug": "avalokita-golden-crown",
+      "photoRows": [
+        {
+          "id": "rowc-s-1797645902726-prhpj-qmxy6",
+          "cols": 1,
+          "photos": [
+            {
+              "id": "pc-s-1797645902726-prhpj-n3v2b",
+              "image": "./images/w-1797169576773-imixu-p-1797169576780-y7w13-12d31074.png",
+              "caption": ""
+            }
+          ]
+        }
+      ],
+      "spec1": "60 × 50 cm",
+      "spec2": "Archival pigment print on paper",
+      "edition": "Edition of 10",
+      "priceKrw": "",
+      "priceUsd": "",
+      "buyKr": "",
+      "buyUs": "",
+      "soldOut": false,
+      "hidden": false,
+      "rowCols": 5,
+      "category": "edition",
+      "shipProfile": "tube",
+      "coverInRows": true,
+      "descriptionEn": "Avalokita: Golden Crown (2026) is an edition from Avalokita, a series that depicts the bodhisattva Avalokiteśvara in pixels.\nArchival pigment print on paper, in an edition of 10.\nImage 44.5 × 37.5 cm, sheet 60 × 50 cm.",
+      "original": {
+        "workId": "w-1797169576773-imixu",
+        "image": "./images/w-1797169576773-imixu-p-1797169576780-y7w13-12d31074.png"
+      },
+      "inquiryOnly": true
+    },
+    {
+      "id": "s-1797645902727-s2erk",
+      "title": "Avalokita: Golden Curls",
+      "author": "",
+      "authorEn": "",
+      "year": "2026",
+      "cover": "./images/w-1797169576773-imixu-p-1797169576781-pilgz-070db6d4.png",
+      "description": "〈Avalokita: Golden Curls〉(2026)는 관음보살을 픽셀로 그린 〈Avalokita〉 연작의 에디션입니다.\n종이에 아카이벌 피그먼트 프린트로 찍은 열 장 한정 에디션입니다.\n이미지 37.5 × 37.5 cm, 종이 50 × 50 cm.",
+      "slug": "avalokita-golden-curls",
+      "photoRows": [
+        {
+          "id": "rowc-s-1797645902727-s2erk-ekzju",
+          "cols": 1,
+          "photos": [
+            {
+              "id": "pc-s-1797645902727-s2erk-5seno",
+              "image": "./images/w-1797169576773-imixu-p-1797169576781-pilgz-070db6d4.png",
+              "caption": ""
+            }
+          ]
+        }
+      ],
+      "spec1": "50 × 50 cm",
+      "spec2": "Archival pigment print on paper",
+      "edition": "Edition of 10",
+      "priceKrw": "",
+      "priceUsd": "",
+      "buyKr": "",
+      "buyUs": "",
+      "soldOut": false,
+      "hidden": false,
+      "rowCols": 5,
+      "category": "edition",
+      "shipProfile": "tube",
+      "coverInRows": true,
+      "descriptionEn": "Avalokita: Golden Curls (2026) is an edition from Avalokita, a series that depicts the bodhisattva Avalokiteśvara in pixels.\nArchival pigment print on paper, in an edition of 10.\nImage 37.5 × 37.5 cm, sheet 50 × 50 cm.",
+      "original": {
+        "workId": "w-1797169576773-imixu",
+        "image": "./images/w-1797169576773-imixu-p-1797169576781-pilgz-070db6d4.png"
+      },
+      "inquiryOnly": true
+    },
+    {
+      "id": "s-1797645902728-9usey",
+      "title": "Avalokita: Spring Dawn",
+      "author": "",
+      "authorEn": "",
+      "year": "2026",
+      "cover": "./images/w-1797169576773-imixu-p-1797169576782-a060v-52a4d32a.png",
+      "description": "〈Avalokita: Spring Dawn〉(2026)는 관음보살을 픽셀로 그린 〈Avalokita〉 연작의 에디션입니다.\n종이에 아카이벌 피그먼트 프린트로 찍은 열 장 한정 에디션입니다.\n이미지 37.5 × 37.5 cm, 종이 50 × 50 cm.",
+      "slug": "avalokita-spring-dawn",
+      "photoRows": [
+        {
+          "id": "rowc-s-1797645902728-9usey-njsg7",
+          "cols": 1,
+          "photos": [
+            {
+              "id": "pc-s-1797645902728-9usey-1j4vs",
+              "image": "./images/w-1797169576773-imixu-p-1797169576782-a060v-52a4d32a.png",
+              "caption": ""
+            }
+          ]
+        }
+      ],
+      "spec1": "50 × 50 cm",
+      "spec2": "Archival pigment print on paper",
+      "edition": "Edition of 10",
+      "priceKrw": "",
+      "priceUsd": "",
+      "buyKr": "",
+      "buyUs": "",
+      "soldOut": false,
+      "hidden": false,
+      "rowCols": 5,
+      "category": "edition",
+      "shipProfile": "tube",
+      "coverInRows": true,
+      "descriptionEn": "Avalokita: Spring Dawn (2026) is an edition from Avalokita, a series that depicts the bodhisattva Avalokiteśvara in pixels.\nArchival pigment print on paper, in an edition of 10.\nImage 37.5 × 37.5 cm, sheet 50 × 50 cm.",
+      "original": {
+        "workId": "w-1797169576773-imixu",
+        "image": "./images/w-1797169576773-imixu-p-1797169576782-a060v-52a4d32a.png"
+      },
+      "inquiryOnly": true
+    },
+    {
+      "id": "s-1797645902729-bzxg4",
+      "title": "Avalokita: Bright Mirror",
+      "author": "",
+      "authorEn": "",
+      "year": "2026",
+      "cover": "./images/w-1797169576773-imixu-p-1797169576783-4k5p5-8390860d.png",
+      "description": "〈Avalokita: Bright Mirror〉(2026)는 관음보살을 픽셀로 그린 〈Avalokita〉 연작의 에디션입니다.\n종이에 아카이벌 피그먼트 프린트로 찍은 열 장 한정 에디션입니다.\n이미지 37.5 × 37.5 cm, 종이 50 × 50 cm.",
+      "slug": "avalokita-bright-mirror",
+      "photoRows": [
+        {
+          "id": "rowc-s-1797645902729-bzxg4-28kno",
+          "cols": 1,
+          "photos": [
+            {
+              "id": "pc-s-1797645902729-bzxg4-gnht0",
+              "image": "./images/w-1797169576773-imixu-p-1797169576783-4k5p5-8390860d.png",
+              "caption": ""
+            }
+          ]
+        }
+      ],
+      "spec1": "50 × 50 cm",
+      "spec2": "Archival pigment print on paper",
+      "edition": "Edition of 10",
+      "priceKrw": "",
+      "priceUsd": "",
+      "buyKr": "",
+      "buyUs": "",
+      "soldOut": false,
+      "hidden": false,
+      "rowCols": 5,
+      "category": "edition",
+      "shipProfile": "tube",
+      "coverInRows": true,
+      "descriptionEn": "Avalokita: Bright Mirror (2026) is an edition from Avalokita, a series that depicts the bodhisattva Avalokiteśvara in pixels.\nArchival pigment print on paper, in an edition of 10.\nImage 37.5 × 37.5 cm, sheet 50 × 50 cm.",
+      "original": {
+        "workId": "w-1797169576773-imixu",
+        "image": "./images/w-1797169576773-imixu-p-1797169576783-4k5p5-8390860d.png"
+      },
+      "inquiryOnly": true
+    },
+    {
       "id": "s-shared-poster-examples",
       "title": "포스터 예시 이미지 묶음 (공통)",
       "slug": "poster-examples",
@@ -6532,7 +6972,27 @@
     "shop/torso-02-art-poster/index.html": "f8dc076c:52540",
     "en/shop/torso-02-art-poster/index.html": "90e94925:45892",
     "shop/torso-07-art-poster/index.html": "be186b5:52540",
-    "en/shop/torso-07-art-poster/index.html": "808f3cac:45892"
+    "en/shop/torso-07-art-poster/index.html": "808f3cac:45892",
+    "shop/avalokita-auspicious-clouds/index.html": "13b6e377:42196",
+    "en/shop/avalokita-auspicious-clouds/index.html": "5c6d77de:38756",
+    "shop/avalokita-mandala/index.html": "ee76e71:41748",
+    "en/shop/avalokita-mandala/index.html": "cf91fb25:38308",
+    "shop/avalokita-thousand-hands/index.html": "5efd2ca5:42068",
+    "en/shop/avalokita-thousand-hands/index.html": "29d31848:38624",
+    "shop/avalokita-peach-blossom/index.html": "70298fce:42024",
+    "en/shop/avalokita-peach-blossom/index.html": "cae79f92:38580",
+    "shop/avalokita-crown-of-hours/index.html": "74b3bd2d:42080",
+    "en/shop/avalokita-crown-of-hours/index.html": "45c73b7:38632",
+    "shop/avalokita-white-lotus/index.html": "6893b9ef:41944",
+    "en/shop/avalokita-white-lotus/index.html": "d998278c:38496",
+    "shop/avalokita-golden-crown/index.html": "8af6bc34:41988",
+    "en/shop/avalokita-golden-crown/index.html": "872677ea:38540",
+    "shop/avalokita-golden-curls/index.html": "47bfe70e:41988",
+    "en/shop/avalokita-golden-curls/index.html": "9e235e62:38540",
+    "shop/avalokita-spring-dawn/index.html": "3f6c9166:41944",
+    "en/shop/avalokita-spring-dawn/index.html": "96e18e4c:38496",
+    "shop/avalokita-bright-mirror/index.html": "a8a4474a:42032",
+    "en/shop/avalokita-bright-mirror/index.html": "cc0a0869:38588"
   },
   "shopDesign": {
     "mainPct": 56,
