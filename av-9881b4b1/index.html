@@ -116,6 +116,7 @@ footer{margin-top:70px;padding-top:18px;border-top:1px solid var(--line);font-si
 </script>
 <script>
 (function(){
+ try{if(localStorage.getItem("lysNoTrack")==="1"||localStorage.getItem("leeArchiveMasterOn_v2"))return}catch(e){}   // 윤성 본인 기기는 기록 안 함
  var API="https://leeyunsung-shop.nu-layer.workers.dev",KEY="DJ6DDMMAZfsHv5qqmEjV",d="",t0=Date.now(),Q=[],sent={};
  try{d=localStorage.getItem("lysd")||"";if(!/^[A-Za-z0-9]{8,40}$/.test(d)){d=(Math.random().toString(36).slice(2)+Date.now().toString(36)).replace(/[^a-z0-9]/g,"").slice(0,16);localStorage.setItem("lysd",d)}}catch(e){d=(Math.random().toString(36).slice(2)+"x0000000").slice(0,16)}
  function flush(beacon){if(!Q.length)return;var u=API+"/api/wk/"+KEY+"/ev",b=JSON.stringify({d:d,evs:Q.splice(0,20)});try{if(beacon&&navigator.sendBeacon){navigator.sendBeacon(u,new Blob([b],{type:"text/plain"}));return}}catch(e){}fetch(u,{method:"POST",headers:{"Content-Type":"text/plain"},body:b,keepalive:true}).catch(function(){})}
