@@ -109,7 +109,7 @@ footer{margin-top:70px;padding-top:18px;border-top:1px solid var(--line);font-si
   document.querySelectorAll(".card").forEach(function(c){var id=c.dataset.id,q=Q[id]||0,l=LEFT[id];
    c.querySelector(".qty span").textContent=q;c.classList.toggle("on",q>0);
    var bs=c.querySelectorAll(".qty button");bs[0].disabled=q<=0;bs[1].disabled=(l!=null&&q>=l)||q>=10;
-   c.querySelector(".left").textContent=l===0?"Sold out":(l!=null&&l<=3?l+" left":"");
+   c.querySelector(".left").textContent=l===0?"Sold out":"";
    c.querySelector(".qty").style.display=l===0?"none":"";});
   var h="",n=0;for(var id in Q){if(!Q[id])continue;n+=Q[id];h+="<tr><td>Avalokita: "+NAMES[id]+(Q[id]>1?" × "+Q[id]:"")+"</td><td>USD "+fmt(UNIT*Q[id])+"</td></tr>"}
   if(!n)h='<tr class="empty"><td colspan="2">Choose prints above with the + buttons.</td></tr>';
